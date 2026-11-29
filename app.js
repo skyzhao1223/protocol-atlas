@@ -44,6 +44,7 @@
     resultCount: document.getElementById('resultCount'),
     clearFilters: document.getElementById('clearFilters'),
     copyLink: document.getElementById('copyLink'),
+    densityToggle: document.getElementById('densityToggle'),
     grid: document.getElementById('grid'),
     empty: document.getElementById('empty'),
     drawer: document.getElementById('drawer'),
@@ -99,6 +100,7 @@
 
   var lastFocused = null;
   var toastTimer = null;
+  var density = 'compact';
 
   function escapeHtml(value) {
     return String(value == null ? '' : value)
@@ -227,6 +229,23 @@
     applyTheme(saved === 'dark' ? 'dark' : 'light');
   }
 
+  function densityLabel() {
+    return t(density === 'compact' ? 'action.comfortable' : 'action.compact');
+  }
+
+  function applyDensity(mode) {
+    density = mode;
+    document.documentElement.setAttribute('data-density', mode);
+    try { localStorage.setItem('protocol-atlas-density', mode); } catch (err) {}
+    if (el.densityToggle) el.densityToggle.textContent = densityLabel();
+  }
+
+  function initDensity() {
+    var saved = null;
+    try { saved = localStorage.getItem('protocol-atlas-density'); } catch (err) {}
+    applyDensity(saved === 'comfortable' ? 'comfortable' : 'compact');
+  }
+
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     el.themeToggle.textContent = theme === 'dark' ? t('theme.toLight') : t('theme.toDark');
@@ -266,6 +285,7 @@
 
     if (el.search) el.search.setAttribute('aria-label', t('search.aria'));
     if (el.langSelect) el.langSelect.setAttribute('aria-label', t('header.lang'));
+    if (el.densityToggle) el.densityToggle.textContent = densityLabel();
     applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
   }
 
@@ -1007,6 +1027,11 @@
     el.themeToggle.addEventListener('click', function () {
       applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
+    if (el.densityToggle) {
+      el.densityToggle.addEventListener('click', function () {
+        applyDensity(density === 'compact' ? 'comfortable' : 'compact');
+      });
+    }
 
     el.langSelect.addEventListener('change', function (e) {
       setLocale(e.target.value);
@@ -1104,6 +1129,7 @@
   initFromUrl();
   if (el.langSelect) el.langSelect.value = state.locale;
   applyLocale();
+  initDensity();
   buildOptions();
   renderRepoLink();
   bindEvents();

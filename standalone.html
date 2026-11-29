@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="light" data-density="compact">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -877,6 +877,82 @@ footer a:hover { text-decoration: underline; }
   footer { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
 }
 
+/* Compact density — same visual language, more entries per screen. */
+[data-density='compact'] body { font-size: 14px; }
+[data-density='compact'] .site-header { padding: 8px 24px; }
+[data-density='compact'] .brand-mark { width: 30px; height: 30px; border-radius: 8px; font-size: 16px; }
+[data-density='compact'] .brand strong { font-size: 14px; }
+[data-density='compact'] .brand small { font-size: 10px; }
+[data-density='compact'] main { padding-bottom: 48px; }
+[data-density='compact'] .hero { padding: 28px 0 20px; gap: 24px; }
+[data-density='compact'] .eyebrow { margin-bottom: 6px; font-size: 11px; }
+[data-density='compact'] .hero h1 { font-size: clamp(26px, 3vw, 38px); }
+[data-density='compact'] .lede { margin-top: 10px; font-size: 14px; line-height: 1.5; }
+[data-density='compact'] .hero-meta > div { min-width: 74px; padding: 8px 12px; }
+[data-density='compact'] .hero-meta strong { font-size: 20px; }
+[data-density='compact'] .hero-meta span { margin-top: 2px; font-size: 11px; }
+
+[data-density='compact'] .controls { padding: 10px; }
+[data-density='compact'] #search { height: 40px; font-size: 14px; }
+[data-density='compact'] .filters { margin-top: 8px; gap: 8px; }
+[data-density='compact'] .chips { gap: 5px; }
+[data-density='compact'] .chip { padding: 4px 9px; font-size: 12px; }
+[data-density='compact'] select { height: 30px; padding: 0 28px 0 9px; font-size: 12px; }
+[data-density='compact'] .lang-select, [data-density='compact'] .theme-toggle { height: 30px; }
+[data-density='compact'] .lang-select { max-width: 128px; padding: 0 30px 0 32px; font-size: 12px; }
+[data-density='compact'] .result-bar { margin-top: 8px; padding-top: 8px; font-size: 12px; }
+[data-density='compact'] .view-btn, [data-density='compact'] .model-btn { padding: 4px 9px; font-size: 12px; }
+
+[data-density='compact'] .grid,
+[data-density='compact'] .family-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+[data-density='compact'] .card { min-height: 124px; padding: 12px; border-radius: 10px; }
+[data-density='compact'] .card-name { font-size: 15px; }
+[data-density='compact'] .card-full { font-size: 10.5px; }
+[data-density='compact'] .card-summary { margin: 8px 0 10px; font-size: 12px; line-height: 1.45; -webkit-line-clamp: 2; }
+[data-density='compact'] .card-foot { gap: 4px; }
+[data-density='compact'] .tag { padding: 2px 6px; font-size: 10px; }
+[data-density='compact'] .card-spec { padding: 2px 6px; font-size: 10px; }
+[data-density='compact'] .layer-badge { padding: 2px 6px; font-size: 10px; }
+
+[data-density='compact'] .family-group { margin-top: 18px; }
+[data-density='compact'] .family-head { padding-bottom: 8px; }
+[data-density='compact'] .family-head h2 { font-size: 17px; }
+[data-density='compact'] .family-desc { margin-top: 0; font-size: 11.5px; }
+[data-density='compact'] .subgroup { margin-top: 12px; }
+[data-density='compact'] .subgroup-head { font-size: 12px; }
+[data-density='compact'] .group-more { margin-top: 8px; padding: 5px 10px; }
+
+[data-density='compact'] .layer-view { margin-top: 16px; }
+[data-density='compact'] .layer-intro h2 { font-size: 18px; }
+[data-density='compact'] .layer-intro p { font-size: 12px; }
+[data-density='compact'] .layer-stack { gap: 6px; }
+[data-density='compact'] .layer-row { grid-template-columns: 150px minmax(0, 1fr); }
+[data-density='compact'] .layer-side { padding: 10px 12px; }
+[data-density='compact'] .layer-num { font-size: 24px; }
+[data-density='compact'] .layer-title { font-size: 13px; }
+[data-density='compact'] .layer-hint { display: none; }
+[data-density='compact'] .layer-body { padding: 9px 12px; }
+[data-density='compact'] .layer-chip { padding: 3px 7px; font-size: 11px; }
+[data-density='compact'] .layer-chips { gap: 4px; }
+
+[data-density='compact'] .drawer { padding: 20px; }
+[data-density='compact'] .drawer h2 { font-size: 24px; }
+[data-density='compact'] .drawer-summary { margin: 12px 0; padding: 12px; font-size: 13px; }
+[data-density='compact'] .facts { gap: 6px; margin-bottom: 14px; }
+[data-density='compact'] .fact { padding: 8px 10px; }
+[data-density='compact'] .drawer-section { margin-top: 16px; }
+[data-density='compact'] .related { gap: 5px; }
+[data-density='compact'] .related button, [data-density='compact'] .btn { padding: 4px 8px; min-height: 0; font-size: 12px; }
+[data-density='compact'] footer { padding-bottom: 24px; }
+
+@media (max-width: 860px) {
+  [data-density='compact'] .hero { padding: 22px 0 16px; }
+}
+@media (max-width: 520px) {
+  [data-density='compact'] .grid, [data-density='compact'] .family-grid { grid-template-columns: 1fr; }
+  [data-density='compact'] .card { min-height: 110px; }
+}
+
 </style>
 </head>
 <body>
@@ -958,6 +1034,7 @@ footer a:hover { text-decoration: underline; }
           <button id="toggleGroups" class="link-btn" type="button" hidden>全部收起</button>
           <button id="clearFilters" class="link-btn" type="button" data-i18n="action.clear">清除筛选</button>
           <button id="copyLink" class="link-btn" type="button" data-i18n="action.copyLink">复制视图链接</button>
+          <button id="densityToggle" class="link-btn" type="button">舒适</button>
         </div>
       </div>
     </section>
@@ -1152,7 +1229,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "全部展开",
         "group.home": "主场：{cat}",
         "action.copyLink": "复制视图链接",
-        "toast.viewCopied": "视图链接已复制"
+        "toast.viewCopied": "视图链接已复制",
+        "action.compact": "紧凑",
+        "action.comfortable": "舒适"
       },
       "en": {
         "title": "Protocol Atlas · Every network protocol in one place",
@@ -1260,7 +1339,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Expand all",
         "group.home": "Home: {cat}",
         "action.copyLink": "Copy view link",
-        "toast.viewCopied": "View link copied"
+        "toast.viewCopied": "View link copied",
+        "action.compact": "Compact",
+        "action.comfortable": "Comfortable"
       },
       "ja": {
         "title": "プロトコル図鑑 · Protocol Atlas",
@@ -1368,7 +1449,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "すべて展開",
         "group.home": "主領域：{cat}",
         "action.copyLink": "表示リンクをコピー",
-        "toast.viewCopied": "表示リンクをコピーしました"
+        "toast.viewCopied": "表示リンクをコピーしました",
+        "action.compact": "コンパクト",
+        "action.comfortable": "ゆったり"
       },
       "ko": {
         "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -1476,7 +1559,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "모두 펼치기",
         "group.home": "주 영역: {cat}",
         "action.copyLink": "보기 링크 복사",
-        "toast.viewCopied": "보기 링크를 복사했습니다"
+        "toast.viewCopied": "보기 링크를 복사했습니다",
+        "action.compact": "간결하게",
+        "action.comfortable": "넉넉하게"
       },
       "de": {
         "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -1584,7 +1669,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Alle aufklappen",
         "group.home": "Heimbereich: {cat}",
         "action.copyLink": "Ansichtslink kopieren",
-        "toast.viewCopied": "Ansichtslink kopiert"
+        "toast.viewCopied": "Ansichtslink kopiert",
+        "action.compact": "Kompakt",
+        "action.comfortable": "Bequem"
       },
       "es": {
         "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -1692,7 +1779,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Expandir todo",
         "group.home": "Área principal: {cat}",
         "action.copyLink": "Copiar enlace de vista",
-        "toast.viewCopied": "Enlace de vista copiado"
+        "toast.viewCopied": "Enlace de vista copiado",
+        "action.compact": "Compacto",
+        "action.comfortable": "Cómodo"
       }
     },
     "categories": {
@@ -19066,6 +19155,7 @@ window.PROTOCOL_ATLAS_DATA = {
     resultCount: document.getElementById('resultCount'),
     clearFilters: document.getElementById('clearFilters'),
     copyLink: document.getElementById('copyLink'),
+    densityToggle: document.getElementById('densityToggle'),
     grid: document.getElementById('grid'),
     empty: document.getElementById('empty'),
     drawer: document.getElementById('drawer'),
@@ -19121,6 +19211,7 @@ window.PROTOCOL_ATLAS_DATA = {
 
   var lastFocused = null;
   var toastTimer = null;
+  var density = 'compact';
 
   function escapeHtml(value) {
     return String(value == null ? '' : value)
@@ -19249,6 +19340,23 @@ window.PROTOCOL_ATLAS_DATA = {
     applyTheme(saved === 'dark' ? 'dark' : 'light');
   }
 
+  function densityLabel() {
+    return t(density === 'compact' ? 'action.comfortable' : 'action.compact');
+  }
+
+  function applyDensity(mode) {
+    density = mode;
+    document.documentElement.setAttribute('data-density', mode);
+    try { localStorage.setItem('protocol-atlas-density', mode); } catch (err) {}
+    if (el.densityToggle) el.densityToggle.textContent = densityLabel();
+  }
+
+  function initDensity() {
+    var saved = null;
+    try { saved = localStorage.getItem('protocol-atlas-density'); } catch (err) {}
+    applyDensity(saved === 'comfortable' ? 'comfortable' : 'compact');
+  }
+
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     el.themeToggle.textContent = theme === 'dark' ? t('theme.toLight') : t('theme.toDark');
@@ -19288,6 +19396,7 @@ window.PROTOCOL_ATLAS_DATA = {
 
     if (el.search) el.search.setAttribute('aria-label', t('search.aria'));
     if (el.langSelect) el.langSelect.setAttribute('aria-label', t('header.lang'));
+    if (el.densityToggle) el.densityToggle.textContent = densityLabel();
     applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
   }
 
@@ -20029,6 +20138,11 @@ window.PROTOCOL_ATLAS_DATA = {
     el.themeToggle.addEventListener('click', function () {
       applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
+    if (el.densityToggle) {
+      el.densityToggle.addEventListener('click', function () {
+        applyDensity(density === 'compact' ? 'comfortable' : 'compact');
+      });
+    }
 
     el.langSelect.addEventListener('change', function (e) {
       setLocale(e.target.value);
@@ -20126,6 +20240,7 @@ window.PROTOCOL_ATLAS_DATA = {
   initFromUrl();
   if (el.langSelect) el.langSelect.value = state.locale;
   applyLocale();
+  initDensity();
   buildOptions();
   renderRepoLink();
   bindEvents();

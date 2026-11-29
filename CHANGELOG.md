@@ -22,6 +22,7 @@ All notable changes to this project are documented here.
 - Colour values in category/family data are validated before being used in inline styles.
 - Sample translated protocol descriptions through `summaryI18n` in Japanese, Korean, German and Spanish.
 - "Copy view link" action and `?id=` URL updates when opening a protocol.
+- Compact density mode (default), with a one-click switch back to the roomier layout; choice is persisted locally.
 - `SPEC-AUDIT.md` and `npm run audit-specs`: a contributor work queue for bare-domain/shared spec links and missing identifiers.
 - Social metadata: `og:site_name`, `og:url` derived from `repository`, and Twitter title/description.
 - `npm test` in the deploy workflow, so a broken data change cannot be published accidentally.

@@ -150,7 +150,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "全部展开",
         "group.home": "主场：{cat}",
         "action.copyLink": "复制视图链接",
-        "toast.viewCopied": "视图链接已复制"
+        "toast.viewCopied": "视图链接已复制",
+        "action.compact": "紧凑",
+        "action.comfortable": "舒适"
       },
       "en": {
         "title": "Protocol Atlas · Every network protocol in one place",
@@ -258,7 +260,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Expand all",
         "group.home": "Home: {cat}",
         "action.copyLink": "Copy view link",
-        "toast.viewCopied": "View link copied"
+        "toast.viewCopied": "View link copied",
+        "action.compact": "Compact",
+        "action.comfortable": "Comfortable"
       },
       "ja": {
         "title": "プロトコル図鑑 · Protocol Atlas",
@@ -366,7 +370,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "すべて展開",
         "group.home": "主領域：{cat}",
         "action.copyLink": "表示リンクをコピー",
-        "toast.viewCopied": "表示リンクをコピーしました"
+        "toast.viewCopied": "表示リンクをコピーしました",
+        "action.compact": "コンパクト",
+        "action.comfortable": "ゆったり"
       },
       "ko": {
         "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -474,7 +480,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "모두 펼치기",
         "group.home": "주 영역: {cat}",
         "action.copyLink": "보기 링크 복사",
-        "toast.viewCopied": "보기 링크를 복사했습니다"
+        "toast.viewCopied": "보기 링크를 복사했습니다",
+        "action.compact": "간결하게",
+        "action.comfortable": "넉넉하게"
       },
       "de": {
         "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -582,7 +590,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Alle aufklappen",
         "group.home": "Heimbereich: {cat}",
         "action.copyLink": "Ansichtslink kopieren",
-        "toast.viewCopied": "Ansichtslink kopiert"
+        "toast.viewCopied": "Ansichtslink kopiert",
+        "action.compact": "Kompakt",
+        "action.comfortable": "Bequem"
       },
       "es": {
         "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -690,7 +700,9 @@ window.PROTOCOL_ATLAS_DATA = {
         "group.expandAll": "Expandir todo",
         "group.home": "Área principal: {cat}",
         "action.copyLink": "Copiar enlace de vista",
-        "toast.viewCopied": "Enlace de vista copiado"
+        "toast.viewCopied": "Enlace de vista copiado",
+        "action.compact": "Compacto",
+        "action.comfortable": "Cómodo"
       }
     },
     "categories": {

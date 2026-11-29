@@ -38,7 +38,7 @@ UI strings, domain names and family names all live in `data/i18n.json`.
 
 The chosen language is remembered in `localStorage`, and `?lang=ja` works as a deep link. A first visit follows the browser language and defaults to English when nothing matches.
 
-Every locale needs all 106 UI keys; the validator reports anything missing. Domain names are required in every locale, family names only in English.
+Every locale needs all 108 UI keys; the validator reports anything missing. Domain names are required in every locale, family names only in English.
 
 ## Quick start
 
