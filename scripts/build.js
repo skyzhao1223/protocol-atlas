@@ -83,6 +83,16 @@ function buildDataFile(categories, families, protocols, i18n, version, repo) {
   return source;
 }
 
+function buildDeployIndex(pages) {
+  const dir = path.join(ROOT, '_site');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const out = html
+    .replace('content="PAGES_URL"', function () { return 'content="' + pages + '"'; })
+    .replace('href="PAGES_URL"', function () { return 'href="' + pages + '"'; });
+  fs.writeFileSync(path.join(dir, 'index.html'), out);
+}
+
 function buildStandalone(dataSource, repo) {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
@@ -113,8 +123,10 @@ function main() {
   const protocols = readJson('protocols.json');
   const i18n = readJson('i18n.json');
   const repo = repoUrl(pkg);
+  const pages = pagesUrl(repo);
   const dataSource = buildDataFile(categories, families, protocols, i18n, pkg.version, repo);
   buildStandalone(dataSource, repo);
+  buildDeployIndex(pages);
   console.log('Built data.js and standalone.html from ' + protocols.length + ' protocols, ' +
     Object.keys(i18n.ui).length + ' locales.');
 }
