@@ -150,7 +150,7 @@ node scripts/assign-primary.js   # 重新推导并写回 families.json
 
 ## 贡献
 
-见 [CONTRIBUTING.md](CONTRIBUTING.md)（中文）或 [CONTRIBUTING.en.md](CONTRIBUTING.en.md)（英文）。最简单的方式是用 Issue 模板报告缺失协议或错误。
+见 [CONTRIBUTING.md](CONTRIBUTING.md)（中文）或 [CONTRIBUTING.en.md](CONTRIBUTING.en.md)（英文）。最简单的方式是用 Issue 模板报告缺失协议或错误。安全问题请按 [SECURITY.md](SECURITY.md) 私下报告；参与项目需遵守 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
 
 ## 许可证
 

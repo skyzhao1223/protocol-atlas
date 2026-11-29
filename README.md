@@ -146,7 +146,7 @@ They can be combined, e.g. `?lang=en&view=layer&model=tcpip&q=tls`. The **Copy v
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese) or [CONTRIBUTING.en.md](CONTRIBUTING.en.md) (English). The easiest path is an issue using one of the templates: a missing protocol, or a correction.
+See [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese) or [CONTRIBUTING.en.md](CONTRIBUTING.en.md) (English). The easiest path is an issue using one of the templates: a missing protocol, or a correction. Report security issues privately as described in [SECURITY.md](SECURITY.md); participation is governed by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## License
 

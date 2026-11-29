@@ -16,6 +16,7 @@ All notable changes to this project are documented here.
 - Removed the onboarding sentence under the first domain group; it read like that group's description and duplicated the visible collapse controls.
 - Added a visible GitHub link in the header, issue-reporting links in the footer, empty state and detail drawer, a back-to-top button and a keyboard skip link.
 - Added canonical / `og:url` metadata pointing at the Pages URL (substituted into both the standalone and deployed HTML), a custom 404 page, licence links in the footer, and feedback when following an `?id=` deep link (including an invalid one).
+- Added `SECURITY.md` and `CODE_OF_CONDUCT.md`, and upgraded Actions to Node 24-compatible majors (Node 22 for the project itself).
 
 ### Added
 
