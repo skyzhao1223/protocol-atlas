@@ -24,6 +24,7 @@
     view: 'category',
     model: 'osi',
     locale: DEFAULT_LOCALE,
+    localeMode: 'auto',
     expandedLayers: {},
     collapsedGroups: {},
     groupKeys: []
@@ -262,6 +263,10 @@
   function buildLangOptions() {
     if (!el.langSelect) return;
     el.langSelect.innerHTML = '';
+    var autoOpt = document.createElement('option');
+    autoOpt.value = 'auto';
+    autoOpt.textContent = t('lang.auto');
+    el.langSelect.appendChild(autoOpt);
     LOCALES.forEach(function (loc) {
       var opt = document.createElement('option');
       opt.value = loc.code;
@@ -290,7 +295,11 @@
     });
 
     if (el.search) el.search.setAttribute('aria-label', t('search.aria'));
-    if (el.langSelect) el.langSelect.setAttribute('aria-label', t('header.lang'));
+    if (el.langSelect) {
+      el.langSelect.setAttribute('aria-label', t('header.lang'));
+      var autoOption = el.langSelect.querySelector('option[value="auto"]');
+      if (autoOption) autoOption.textContent = t('lang.auto');
+    }
     if (el.densityToggle) el.densityToggle.textContent = densityLabel();
     if (el.headerRepoLink) {
       el.headerRepoLink.setAttribute('aria-label', t('header.github'));
@@ -301,21 +310,22 @@
   }
 
   function setLocale(code) {
-    if (!isLocale(code) || code === state.locale) return;
-    state.locale = code;
+    var isAuto = code === 'auto';
+    if (!isAuto && !isLocale(code)) return;
+    var next = isAuto ? detectBrowserLocale() : code;
+    var mode = isAuto ? 'auto' : 'manual';
+    if (next === state.locale && mode === state.localeMode) return;
+    state.locale = next;
+    state.localeMode = mode;
     try { localStorage.setItem('protocol-atlas-locale', code); } catch (err) {}
-    if (el.langSelect) el.langSelect.value = code;
+    if (el.langSelect) el.langSelect.value = isAuto ? 'auto' : code;
     applyLocale();
     buildOptions();
     render();
     if (currentDrawerId) openDrawer(currentDrawerId);
   }
 
-  function detectLocale() {
-    var saved = null;
-    try { saved = localStorage.getItem('protocol-atlas-locale'); } catch (err) {}
-    if (saved && isLocale(saved)) return saved;
-
+  function detectBrowserLocale() {
     var prefs = (navigator.languages && navigator.languages.length)
       ? navigator.languages
       : [navigator.language || ''];
@@ -324,6 +334,14 @@
       if (isLocale(base)) return base;
     }
     return FALLBACK_LOCALE;
+  }
+
+  function detectLocale() {
+    var saved = null;
+    try { saved = localStorage.getItem('protocol-atlas-locale'); } catch (err) {}
+    if (saved === 'auto') return { code: detectBrowserLocale(), mode: 'auto' };
+    if (saved && isLocale(saved)) return { code: saved, mode: 'manual' };
+    return { code: detectBrowserLocale(), mode: 'auto' };
   }
 
   function layerOrder(layer) {
@@ -1127,7 +1145,10 @@
     try {
       var params = new URLSearchParams(window.location.search);
       var lang = params.get('lang');
-      if (lang && isLocale(lang)) state.locale = lang;
+      if (lang && isLocale(lang)) {
+        state.locale = lang;
+        state.localeMode = 'manual';
+      }
       var view = params.get('view');
       if (view === 'category' || view === 'list' || view === 'family' || view === 'layer') state.view = view;
       else if (params.get('group') === '1' || params.get('group') === 'true') state.view = 'family';
@@ -1166,9 +1187,11 @@
 
   initTheme();
   buildLangOptions();
-  state.locale = detectLocale();
+  var detected = detectLocale();
+  state.locale = detected.code;
+  state.localeMode = detected.mode;
   initFromUrl();
-  if (el.langSelect) el.langSelect.value = state.locale;
+  if (el.langSelect) el.langSelect.value = state.localeMode === 'auto' ? 'auto' : state.locale;
   applyLocale();
   initDensity();
   buildOptions();

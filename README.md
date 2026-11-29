@@ -18,7 +18,7 @@ Unlike Wikipedia or a bare link list, the point here is **context**: which layer
 - Collapsible groups: click a group title to fold it, or use Collapse all / Expand all in the toolbar — collapsed, the page turns into a domain index
 - Filters: domain, family, layer, transport, standard status (current / legacy / deprecated)
 - Details: direct specification link, related protocols, dependency and supersession links, copy entry
-- Six UI languages: 中文, English, 日本語, 한국어, Deutsch, Español
+- Six UI languages: 中文, English, 日本語, 한국어, Deutsch, Español — follows the browser by default
 - Light and dark themes, mobile layout, keyboard shortcut (`/` focuses search)
 
 ## Languages
@@ -36,7 +36,7 @@ UI strings, domain names and family names all live in `data/i18n.json`.
 
 **Fallback chain**: `summaryI18n[locale]` → `summaryEn` → `summary`. When the page falls back to English, the detail panel shows a note saying no translation exists yet for that entry. Family names are currently Chinese and English only; other locales fall back to English.
 
-The chosen language is remembered in `localStorage`, and `?lang=ja` works as a deep link. A first visit follows the browser language and defaults to English when nothing matches.
+By default the UI follows the browser language on **every** visit (matching `zh`, `en`, `ja`, `ko`, `de`, `es`; otherwise English). Choosing a specific language remembers that choice; selecting **Follow browser** returns to automatic switching. `?lang=ja` forces a language for one visit.
 
 Every locale needs all 116 UI keys; the validator reports anything missing. Domain names are required in every locale, family names only in English.
 

@@ -1296,7 +1296,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "跳到主要内容",
         "footer.license": "许可证：",
         "toast.deepLinkFound": "已打开 {name} 的详情",
-        "toast.deepLinkMissing": "未找到该协议，链接可能已过期"
+        "toast.deepLinkMissing": "未找到该协议，链接可能已过期",
+        "lang.auto": "跟随浏览器"
       },
       "en": {
         "title": "Protocol Atlas · Every network protocol in one place",
@@ -1414,7 +1415,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "Skip to content",
         "footer.license": "License:",
         "toast.deepLinkFound": "Opened details for {name}",
-        "toast.deepLinkMissing": "Protocol not found; this link may be outdated"
+        "toast.deepLinkMissing": "Protocol not found; this link may be outdated",
+        "lang.auto": "Follow browser"
       },
       "ja": {
         "title": "プロトコル図鑑 · Protocol Atlas",
@@ -1532,7 +1534,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "コンテンツへスキップ",
         "footer.license": "ライセンス：",
         "toast.deepLinkFound": "{name} の詳細を開きました",
-        "toast.deepLinkMissing": "プロトコルが見つかりません。リンクが古い可能性があります"
+        "toast.deepLinkMissing": "プロトコルが見つかりません。リンクが古い可能性があります",
+        "lang.auto": "ブラウザに合わせる"
       },
       "ko": {
         "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -1650,7 +1653,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "본문으로 건너뛰기",
         "footer.license": "라이선스:",
         "toast.deepLinkFound": "{name} 상세 정보를 열었습니다",
-        "toast.deepLinkMissing": "프로토콜을 찾을 수 없습니다. 링크가 오래된 것일 수 있습니다"
+        "toast.deepLinkMissing": "프로토콜을 찾을 수 없습니다. 링크가 오래된 것일 수 있습니다",
+        "lang.auto": "브라우저 설정 따르기"
       },
       "de": {
         "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -1768,7 +1772,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "Zum Inhalt springen",
         "footer.license": "Lizenz:",
         "toast.deepLinkFound": "Details für {name} geöffnet",
-        "toast.deepLinkMissing": "Protokoll nicht gefunden; der Link ist möglicherweise veraltet"
+        "toast.deepLinkMissing": "Protokoll nicht gefunden; der Link ist möglicherweise veraltet",
+        "lang.auto": "Browser folgen"
       },
       "es": {
         "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -1886,7 +1891,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "skip.content": "Saltar al contenido",
         "footer.license": "Licencia:",
         "toast.deepLinkFound": "Detalles de {name} abiertos",
-        "toast.deepLinkMissing": "No se encontró el protocolo; el enlace puede estar obsoleto"
+        "toast.deepLinkMissing": "No se encontró el protocolo; el enlace puede estar obsoleto",
+        "lang.auto": "Seguir el navegador"
       }
     },
     "categories": {
@@ -19240,6 +19246,7 @@ window.PROTOCOL_ATLAS_DATA = {
     view: 'category',
     model: 'osi',
     locale: DEFAULT_LOCALE,
+    localeMode: 'auto',
     expandedLayers: {},
     collapsedGroups: {},
     groupKeys: []
@@ -19478,6 +19485,10 @@ window.PROTOCOL_ATLAS_DATA = {
   function buildLangOptions() {
     if (!el.langSelect) return;
     el.langSelect.innerHTML = '';
+    var autoOpt = document.createElement('option');
+    autoOpt.value = 'auto';
+    autoOpt.textContent = t('lang.auto');
+    el.langSelect.appendChild(autoOpt);
     LOCALES.forEach(function (loc) {
       var opt = document.createElement('option');
       opt.value = loc.code;
@@ -19506,7 +19517,11 @@ window.PROTOCOL_ATLAS_DATA = {
     });
 
     if (el.search) el.search.setAttribute('aria-label', t('search.aria'));
-    if (el.langSelect) el.langSelect.setAttribute('aria-label', t('header.lang'));
+    if (el.langSelect) {
+      el.langSelect.setAttribute('aria-label', t('header.lang'));
+      var autoOption = el.langSelect.querySelector('option[value="auto"]');
+      if (autoOption) autoOption.textContent = t('lang.auto');
+    }
     if (el.densityToggle) el.densityToggle.textContent = densityLabel();
     if (el.headerRepoLink) {
       el.headerRepoLink.setAttribute('aria-label', t('header.github'));
@@ -19517,21 +19532,22 @@ window.PROTOCOL_ATLAS_DATA = {
   }
 
   function setLocale(code) {
-    if (!isLocale(code) || code === state.locale) return;
-    state.locale = code;
+    var isAuto = code === 'auto';
+    if (!isAuto && !isLocale(code)) return;
+    var next = isAuto ? detectBrowserLocale() : code;
+    var mode = isAuto ? 'auto' : 'manual';
+    if (next === state.locale && mode === state.localeMode) return;
+    state.locale = next;
+    state.localeMode = mode;
     try { localStorage.setItem('protocol-atlas-locale', code); } catch (err) {}
-    if (el.langSelect) el.langSelect.value = code;
+    if (el.langSelect) el.langSelect.value = isAuto ? 'auto' : code;
     applyLocale();
     buildOptions();
     render();
     if (currentDrawerId) openDrawer(currentDrawerId);
   }
 
-  function detectLocale() {
-    var saved = null;
-    try { saved = localStorage.getItem('protocol-atlas-locale'); } catch (err) {}
-    if (saved && isLocale(saved)) return saved;
-
+  function detectBrowserLocale() {
     var prefs = (navigator.languages && navigator.languages.length)
       ? navigator.languages
       : [navigator.language || ''];
@@ -19540,6 +19556,14 @@ window.PROTOCOL_ATLAS_DATA = {
       if (isLocale(base)) return base;
     }
     return FALLBACK_LOCALE;
+  }
+
+  function detectLocale() {
+    var saved = null;
+    try { saved = localStorage.getItem('protocol-atlas-locale'); } catch (err) {}
+    if (saved === 'auto') return { code: detectBrowserLocale(), mode: 'auto' };
+    if (saved && isLocale(saved)) return { code: saved, mode: 'manual' };
+    return { code: detectBrowserLocale(), mode: 'auto' };
   }
 
   function layerOrder(layer) {
@@ -20343,7 +20367,10 @@ window.PROTOCOL_ATLAS_DATA = {
     try {
       var params = new URLSearchParams(window.location.search);
       var lang = params.get('lang');
-      if (lang && isLocale(lang)) state.locale = lang;
+      if (lang && isLocale(lang)) {
+        state.locale = lang;
+        state.localeMode = 'manual';
+      }
       var view = params.get('view');
       if (view === 'category' || view === 'list' || view === 'family' || view === 'layer') state.view = view;
       else if (params.get('group') === '1' || params.get('group') === 'true') state.view = 'family';
@@ -20382,9 +20409,11 @@ window.PROTOCOL_ATLAS_DATA = {
 
   initTheme();
   buildLangOptions();
-  state.locale = detectLocale();
+  var detected = detectLocale();
+  state.locale = detected.code;
+  state.localeMode = detected.mode;
   initFromUrl();
-  if (el.langSelect) el.langSelect.value = state.locale;
+  if (el.langSelect) el.langSelect.value = state.localeMode === 'auto' ? 'auto' : state.locale;
   applyLocale();
   initDensity();
   buildOptions();

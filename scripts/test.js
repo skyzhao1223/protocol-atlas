@@ -74,7 +74,7 @@ check('localized labels and UI packs', function () {
 
 check('i18n packs and translated summaries', function () {
   Object.keys(i18n.ui).forEach(function (code) {
-    assert.strictEqual(Object.keys(i18n.ui[code]).length, 116, code + ' UI key count');
+    assert.strictEqual(Object.keys(i18n.ui[code]).length, 117, code + ' UI key count');
   });
   const translated = protocols.filter(function (p) {
     return p.summaryI18n && Object.keys(p.summaryI18n).length === 4;
