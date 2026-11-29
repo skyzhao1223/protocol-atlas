@@ -1,0 +1,57 @@
+{
+  "web": {
+    "label": "Web 与互联网",
+    "short": "Web",
+    "color": "#4f8cff"
+  },
+  "network": {
+    "label": "网络分层",
+    "short": "网络",
+    "color": "#00b8a9"
+  },
+  "media": {
+    "label": "音视频与流媒体",
+    "short": "音视频",
+    "color": "#f59e0b"
+  },
+  "hardware": {
+    "label": "硬件与总线",
+    "short": "硬件",
+    "color": "#8b5cf6"
+  },
+  "industrial": {
+    "label": "工业与物联网",
+    "short": "IoT",
+    "color": "#10b981"
+  },
+  "security": {
+    "label": "安全与认证",
+    "short": "安全",
+    "color": "#ef4444"
+  },
+  "app": {
+    "label": "应用服务",
+    "short": "应用",
+    "color": "#3b82f6"
+  },
+  "storage": {
+    "label": "存储与消息",
+    "short": "存储",
+    "color": "#6366f1"
+  },
+  "wireless": {
+    "label": "无线通信",
+    "short": "无线",
+    "color": "#06b6d4"
+  },
+  "telecom": {
+    "label": "电信与移动网络",
+    "short": "电信",
+    "color": "#d946ef"
+  },
+  "industry": {
+    "label": "行业专用",
+    "short": "行业",
+    "color": "#f97316"
+  }
+}

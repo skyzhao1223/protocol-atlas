@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Protocol Atlas Entry",
+  "type": "object",
+  "required": ["id", "name", "fullName", "category", "layer", "transport", "ports", "spec", "summary", "tags", "familyIds"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Stable lowercase slug, unique across all entries"
+    },
+    "name": { "type": "string", "minLength": 1, "description": "Common name, e.g. HTTP/3" },
+    "fullName": { "type": "string", "minLength": 1, "description": "Expanded official name" },
+    "category": { "type": "string", "description": "Key from categories.json" },
+    "layer": { "type": "string", "description": "OSI layer, e.g. L7, L2/L3, or — for non-layered formats" },
+    "transport": { "type": "string", "description": "Underlying transport or medium" },
+    "ports": { "type": "string", "description": "Well-known ports or 无 / 动态" },
+    "spec": { "type": "string", "format": "uri", "description": "Official specification URL" },
+    "summary": { "type": "string", "minLength": 1, "description": "Chinese description" },
+    "summaryEn": { "type": "string", "description": "English description" },
+    "summaryEnGenerated": { "type": "boolean", "description": "True when summaryEn was template-generated and needs human review" },
+    "summaryI18n": {
+      "type": "object",
+      "description": "Optional per-locale descriptions keyed by a locale code declared in data/i18n.json (e.g. {\"ja\": \"...\"}). Missing locales fall back to summaryEn, then summary.",
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "standard": { "type": "string", "description": "Standard identifier, e.g. RFC 9114" },
+    "status": { "type": "string", "enum": ["current", "legacy", "deprecated"], "description": "Standard status" },
+    "tags": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "familyIds": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "dependsOn": { "type": "array", "items": { "type": "string" }, "description": "IDs of protocols this one builds on" },
+    "supersededBy": { "type": "array", "items": { "type": "string" }, "description": "IDs of modern protocols that replaced this one" }
+  },
+  "definitions": {
+    "family": {
+      "type": "object",
+      "description": "One entry in data/families.json",
+      "required": ["label", "desc", "color", "primaryCategory"],
+      "properties": {
+        "label": { "type": "string", "description": "Chinese family name" },
+        "desc": { "type": "string", "description": "Chinese one-line description" },
+        "color": { "type": "string", "description": "Accent colour used for the family dot and tag" },
+        "primaryCategory": {
+          "type": "string",
+          "description": "Domain the family mostly lives in. Derived from member protocols by scripts/assign-primary.js; validate.js fails when it drifts from the majority."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1187 @@
+{
+  "defaultLocale": "zh",
+  "fallbackLocale": "en",
+  "locales": [
+    {
+      "code": "zh",
+      "name": "中文",
+      "htmlLang": "zh-CN",
+      "contentLocale": "zh"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "htmlLang": "en",
+      "contentLocale": "en"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "htmlLang": "ja",
+      "contentLocale": "en"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "htmlLang": "ko",
+      "contentLocale": "en"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "htmlLang": "de",
+      "contentLocale": "en"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "htmlLang": "es",
+      "contentLocale": "en"
+    }
+  ],
+  "ui": {
+    "zh": {
+      "title": "协议图谱 · Protocol Atlas",
+      "description": "协议图谱：收录 HTTP、TCP/IP、音视频、硬件总线、工业物联网、安全认证等 {n} 种协议。按领域、协议族与 OSI 分层浏览，查看层级、端口、承载方式与官方标准链接。",
+      "brand.name": "协议图谱",
+      "brand.sub": "Protocol Atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "切换语言",
+      "theme.toLight": "浅色",
+      "theme.toDark": "深色",
+      "theme.aria": "切换深浅色主题",
+      "hero.eyebrow": "网络 · 音视频 · 硬件 · 工业 · 安全",
+      "hero.title": "所有协议，一个页面查清",
+      "hero.lede": "从 HTTP/3 到 I2C，从 BGP 到 HLS，从 Wi-Fi 7 到 IEC 61850。搜索名称、端口或标准号，快速查看协议分层、承载方式、典型用途与官方规范。",
+      "stat.protocols": "协议条目",
+      "stat.categories": "协议领域",
+      "stat.families": "协议族",
+      "search.placeholder": "搜索协议名、全称、端口或标准号，例如 443 / QUIC / I2C",
+      "search.aria": "搜索协议",
+      "filter.categories": "按领域筛选",
+      "filter.allCategories": "全部领域",
+      "filter.allFamilies": "全部协议族",
+      "filter.allLayers": "全部层级",
+      "filter.allTransports": "全部承载",
+      "filter.allStatuses": "全部状态",
+      "filter.status": "按标准状态筛选",
+      "sort.aria": "排序方式",
+      "status.current": "现行",
+      "status.legacy": "遗留",
+      "status.deprecated": "已废弃",
+      "sort.default": "默认排序",
+      "sort.name": "按名称",
+      "sort.category": "按领域",
+      "sort.layer": "按层级",
+      "result.all": "显示全部 {n} 个协议",
+      "result.filtered": "找到 {n} 个协议",
+      "result.layered": "分层展示 {n} 个协议（跨层协议会在多层出现）",
+      "view.category": "领域",
+      "view.family": "协议族",
+      "view.layer": "分层图",
+      "view.list": "平铺",
+      "view.aria": "视图切换",
+      "action.clear": "清除筛选",
+      "group.count": "{n} 个协议",
+      "group.desc": "点击分组标题可收起，点「展开全部」查看完整列表，点卡片看细节。",
+      "group.expand": "展开全部 {n} 个",
+      "group.collapse": "收起",
+      "layer.title": "协议分层视图",
+      "layer.intro": "上层把数据交给下层封装，下层逐层加上地址、帧头与电信号。点击协议查看详情，点击层名可筛选该层。",
+      "layer.aria": "协议分层视图",
+      "layer.model.aria": "分层模型切换",
+      "layer.model.osi": "OSI 七层",
+      "layer.model.tcpip": "TCP/IP 四层",
+      "layer.flow.send": "发送：上层 → 下层，逐层封装 ↓",
+      "layer.flow.recv": "接收：下层 → 上层，逐层解封 ↑",
+      "layer.filterHint": "点击筛选该层",
+      "layer.empty": "当前筛选下该层没有协议",
+      "layer.more": "展开全部 +{n}",
+      "empty.title": "没有找到匹配的协议",
+      "empty.hint": "试试更短的关键词，或清除筛选条件。",
+      "drawer.kicker": "协议详情",
+      "drawer.close": "关闭详情",
+      "card.spec": "规范 ↗",
+      "card.specTitle": "直接打开官方规范：{url}",
+      "fact.category": "所属领域",
+      "fact.layer": "OSI 层级",
+      "fact.transport": "承载方式",
+      "fact.ports": "常见端口",
+      "section.families": "所属协议族",
+      "section.standard": "标准编号",
+      "section.superseded": "被以下协议取代",
+      "section.stack": "协议栈",
+      "section.tags": "关键词",
+      "section.related": "相关协议",
+      "section.spec": "官方规范",
+      "btn.viewSpec": "查看官方规范 ↗",
+      "btn.copySpec": "复制规范链接",
+      "btn.copyEntry": "复制条目",
+      "btn.copied": "已复制",
+      "toast.entryCopied": "协议信息已复制",
+      "toast.textCopyFailed": "复制失败，请手动选择文本",
+      "toast.noClipboard": "当前环境不支持自动复制",
+      "toast.specCopied": "规范链接已复制",
+      "toast.linkCopyFailed": "复制失败，请手动选择链接",
+      "toast.layerFiltered": "已筛选 {layer}，点击「平铺」可切换回来",
+      "note.machine": "机器生成的译文 — 欢迎在 GitHub 上帮我们改进。",
+      "note.fallback": "该条目暂无{lang}说明，当前显示英文。",
+      "copy.category": "领域",
+      "copy.families": "协议族",
+      "copy.layer": "层级",
+      "copy.transport": "承载",
+      "copy.ports": "端口",
+      "copy.summary": "说明",
+      "copy.spec": "规范",
+      "footer.text": "数据来源：RFC Editor、IANA、IEEE、W3C、OASIS、3GPP、ISO、ITU-T 及各协议官方标准组织。条目持续扩充，若发现遗漏或错误欢迎反馈。",
+      "layer.cross": "跨层 / 非分层",
+      "filter.families": "按协议族筛选",
+      "filter.layers": "按层级筛选",
+      "filter.transports": "按承载方式筛选",
+      "filter.section": "协议筛选",
+      "stat.aria": "站点统计",
+      "list.aria": "协议列表",
+      "group.toggle": "收起或展开该分组",
+      "group.collapseAll": "全部收起",
+      "group.expandAll": "全部展开",
+      "group.home": "主场：{cat}",
+      "action.copyLink": "复制视图链接",
+      "toast.viewCopied": "视图链接已复制"
+    },
+    "en": {
+      "title": "Protocol Atlas · Every network protocol in one place",
+      "description": "Protocol Atlas: {n} protocols across networking, media, hardware buses, industrial IoT and security. Browse by domain, protocol family and OSI layer, with ports, transports and official specs.",
+      "brand.name": "Protocol Atlas",
+      "brand.sub": "protocol-atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "Change language",
+      "theme.toLight": "Light",
+      "theme.toDark": "Dark",
+      "theme.aria": "Toggle colour theme",
+      "hero.eyebrow": "NETWORK · MEDIA · HARDWARE · INDUSTRY · SECURITY",
+      "hero.title": "Every protocol, in one place",
+      "hero.lede": "From HTTP/3 to I2C, from BGP to HLS, from Wi-Fi 7 to IEC 61850. Search by name, port or standard number to see the layers, transport, typical use and the official specification.",
+      "stat.protocols": "Protocols",
+      "stat.categories": "Domains",
+      "stat.families": "Families",
+      "search.placeholder": "Search name, full name, port or standard — e.g. 443 / QUIC / I2C",
+      "search.aria": "Search protocols",
+      "filter.categories": "Filter by domain",
+      "filter.allCategories": "All domains",
+      "filter.allFamilies": "All families",
+      "filter.allLayers": "All layers",
+      "filter.allTransports": "All transports",
+      "filter.allStatuses": "All statuses",
+      "filter.status": "Filter by standard status",
+      "sort.aria": "Sort order",
+      "status.current": "Current",
+      "status.legacy": "Legacy",
+      "status.deprecated": "Deprecated",
+      "sort.default": "Default order",
+      "sort.name": "Name",
+      "sort.category": "Domain",
+      "sort.layer": "Layer",
+      "result.all": "Showing all {n} protocols",
+      "result.filtered": "{n} protocols found",
+      "result.layered": "{n} protocols by layer (cross-layer entries appear in several)",
+      "view.category": "Domains",
+      "view.family": "Families",
+      "view.layer": "Layers",
+      "view.list": "All",
+      "view.aria": "View",
+      "action.clear": "Clear filters",
+      "group.count": "{n} protocols",
+      "group.desc": "Click a group title to collapse it, use Show all for the full list, open a card for details.",
+      "group.expand": "Show all {n}",
+      "group.collapse": "Collapse",
+      "layer.title": "Protocol layer view",
+      "layer.intro": "Each layer hands data down for encapsulation; lower layers add addresses, framing and signals. Open a protocol for details, or click a layer name to filter by it.",
+      "layer.aria": "Protocol layer view",
+      "layer.model.aria": "Layer model",
+      "layer.model.osi": "OSI 7-layer",
+      "layer.model.tcpip": "TCP/IP 4-layer",
+      "layer.flow.send": "Sending: upper → lower, encapsulated ↓",
+      "layer.flow.recv": "Receiving: lower → upper, decapsulated ↑",
+      "layer.filterHint": "Click to filter this layer",
+      "layer.empty": "No protocol in this layer under the current filters",
+      "layer.more": "Show all +{n}",
+      "empty.title": "No matching protocol",
+      "empty.hint": "Try a shorter keyword, or clear the filters.",
+      "drawer.kicker": "Protocol detail",
+      "drawer.close": "Close details",
+      "card.spec": "Spec ↗",
+      "card.specTitle": "Open the official specification: {url}",
+      "fact.category": "Domain",
+      "fact.layer": "OSI layer",
+      "fact.transport": "Transport",
+      "fact.ports": "Well-known ports",
+      "section.families": "Protocol families",
+      "section.standard": "Standard",
+      "section.superseded": "Superseded by",
+      "section.stack": "Protocol stack",
+      "section.tags": "Keywords",
+      "section.related": "Related protocols",
+      "section.spec": "Official specification",
+      "btn.viewSpec": "Open official spec ↗",
+      "btn.copySpec": "Copy spec link",
+      "btn.copyEntry": "Copy entry",
+      "btn.copied": "Copied",
+      "toast.entryCopied": "Protocol copied",
+      "toast.textCopyFailed": "Copy failed — select the text manually",
+      "toast.noClipboard": "Clipboard is not available in this context",
+      "toast.specCopied": "Spec link copied",
+      "toast.linkCopyFailed": "Copy failed — copy the link manually",
+      "toast.layerFiltered": "Filtered to {layer}; switch back with “All”",
+      "note.machine": "Machine-generated translation — help us improve it on GitHub.",
+      "note.fallback": "No {lang} description yet — showing English.",
+      "copy.category": "Domain",
+      "copy.families": "Families",
+      "copy.layer": "Layer",
+      "copy.transport": "Transport",
+      "copy.ports": "Ports",
+      "copy.summary": "Summary",
+      "copy.spec": "Spec",
+      "footer.text": "Data sourced from RFC Editor, IANA, IEEE, W3C, OASIS, 3GPP, ISO, ITU-T and each protocol's standards body. Entries grow continuously — corrections and additions are welcome.",
+      "layer.cross": "Cross-layer / non-layered",
+      "filter.families": "Filter by protocol family",
+      "filter.layers": "Filter by layer",
+      "filter.transports": "Filter by transport",
+      "filter.section": "Protocol filters",
+      "stat.aria": "Site statistics",
+      "list.aria": "Protocol list",
+      "group.toggle": "Collapse or expand this group",
+      "group.collapseAll": "Collapse all",
+      "group.expandAll": "Expand all",
+      "group.home": "Home: {cat}",
+      "action.copyLink": "Copy view link",
+      "toast.viewCopied": "View link copied"
+    },
+    "ja": {
+      "title": "プロトコル図鑑 · Protocol Atlas",
+      "description": "プロトコル図鑑：HTTP、TCP/IP、音声・映像、ハードウェアバス、産業 IoT、セキュリティなど {n} 件のプロトコルを収録。ドメイン・プロトコルファミリー・OSI 階層で閲覧でき、階層・ポート・下位伝送・公式仕様を確認できます。",
+      "brand.name": "プロトコル図鑑",
+      "brand.sub": "Protocol Atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "言語を切り替える",
+      "theme.toLight": "ライト",
+      "theme.toDark": "ダーク",
+      "theme.aria": "配色テーマを切り替える",
+      "hero.eyebrow": "ネットワーク · 音声映像 · ハードウェア · 産業 · セキュリティ",
+      "hero.title": "あらゆるプロトコルを、この 1 ページで",
+      "hero.lede": "HTTP/3 から I2C まで、BGP から HLS まで、Wi-Fi 7 から IEC 61850 まで。名前・ポート・規格番号で検索し、階層、下位伝送、主な用途、公式仕様をすぐに確認できます。",
+      "stat.protocols": "プロトコル",
+      "stat.categories": "ドメイン",
+      "stat.families": "ファミリー",
+      "search.placeholder": "名前・正式名称・ポート・規格番号で検索（例：443 / QUIC / I2C）",
+      "search.aria": "プロトコルを検索",
+      "filter.categories": "ドメインで絞り込む",
+      "filter.allCategories": "すべてのドメイン",
+      "filter.allFamilies": "すべてのファミリー",
+      "filter.allLayers": "すべての階層",
+      "filter.allTransports": "すべての下位伝送",
+      "filter.allStatuses": "すべての状態",
+      "filter.status": "規格の状態で絞り込む",
+      "sort.aria": "並び順",
+      "status.current": "現行",
+      "status.legacy": "レガシー",
+      "status.deprecated": "廃止",
+      "sort.default": "既定順",
+      "sort.name": "名前順",
+      "sort.category": "ドメイン順",
+      "sort.layer": "階層順",
+      "result.all": "{n} 件すべてを表示中",
+      "result.filtered": "{n} 件見つかりました",
+      "result.layered": "階層別に {n} 件を表示（複数階層の項目は各階層に表示されます）",
+      "view.category": "ドメイン",
+      "view.family": "ファミリー",
+      "view.layer": "階層図",
+      "view.list": "一覧",
+      "view.aria": "表示の切り替え",
+      "action.clear": "絞り込みを解除",
+      "group.count": "{n} 件",
+      "group.desc": "グループ名をクリックすると折りたためます。すべて表示で全件、カードで詳細を確認できます。",
+      "group.expand": "全 {n} 件を表示",
+      "group.collapse": "折りたたむ",
+      "layer.title": "プロトコル階層ビュー",
+      "layer.intro": "上位層はデータを下位層へ渡してカプセル化し、下位層はアドレス・フレーム・電気信号を付加します。プロトコルをクリックすると詳細、階層名をクリックするとその階層で絞り込めます。",
+      "layer.aria": "プロトコル階層ビュー",
+      "layer.model.aria": "階層モデルの切り替え",
+      "layer.model.osi": "OSI 7 階層",
+      "layer.model.tcpip": "TCP/IP 4 階層",
+      "layer.flow.send": "送信：上位 → 下位へ順にカプセル化 ↓",
+      "layer.flow.recv": "受信：下位 → 上位へ順にデカプセル化 ↑",
+      "layer.filterHint": "クリックでこの階層に絞り込む",
+      "layer.empty": "現在の条件ではこの階層にプロトコルがありません",
+      "layer.more": "すべて表示 +{n}",
+      "empty.title": "一致するプロトコルがありません",
+      "empty.hint": "キーワードを短くするか、絞り込みを解除してください。",
+      "drawer.kicker": "プロトコル詳細",
+      "drawer.close": "詳細を閉じる",
+      "card.spec": "仕様 ↗",
+      "card.specTitle": "公式仕様を開く：{url}",
+      "fact.category": "ドメイン",
+      "fact.layer": "OSI 階層",
+      "fact.transport": "下位伝送",
+      "fact.ports": "代表ポート",
+      "section.families": "所属ファミリー",
+      "section.standard": "規格番号",
+      "section.superseded": "後継プロトコル",
+      "section.stack": "プロトコルスタック",
+      "section.tags": "キーワード",
+      "section.related": "関連プロトコル",
+      "section.spec": "公式仕様",
+      "btn.viewSpec": "公式仕様を開く ↗",
+      "btn.copySpec": "仕様リンクをコピー",
+      "btn.copyEntry": "項目をコピー",
+      "btn.copied": "コピーしました",
+      "toast.entryCopied": "プロトコル情報をコピーしました",
+      "toast.textCopyFailed": "コピーできませんでした。テキストを手動で選択してください",
+      "toast.noClipboard": "この環境では自動コピーを利用できません",
+      "toast.specCopied": "仕様リンクをコピーしました",
+      "toast.linkCopyFailed": "コピーできませんでした。リンクを手動でコピーしてください",
+      "toast.layerFiltered": "{layer} で絞り込みました。「一覧」で戻れます",
+      "note.machine": "機械生成の翻訳です。GitHub での改善にご協力ください。",
+      "note.fallback": "この項目には{lang}の説明がまだありません。英語で表示しています。",
+      "copy.category": "ドメイン",
+      "copy.families": "ファミリー",
+      "copy.layer": "階層",
+      "copy.transport": "下位伝送",
+      "copy.ports": "ポート",
+      "copy.summary": "説明",
+      "copy.spec": "仕様",
+      "footer.text": "データ出典：RFC Editor、IANA、IEEE、W3C、OASIS、3GPP、ISO、ITU-T および各プロトコルの標準化団体。項目は継続的に追加しています。漏れや誤りの指摘は歓迎します。",
+      "layer.cross": "複数階層 / 階層なし",
+      "filter.families": "ファミリーで絞り込む",
+      "filter.layers": "階層で絞り込む",
+      "filter.transports": "下位伝送で絞り込む",
+      "filter.section": "プロトコルの絞り込み",
+      "stat.aria": "サイト統計",
+      "list.aria": "プロトコル一覧",
+      "group.toggle": "このグループを折りたたむ／展開する",
+      "group.collapseAll": "すべて折りたたむ",
+      "group.expandAll": "すべて展開",
+      "group.home": "主領域：{cat}",
+      "action.copyLink": "表示リンクをコピー",
+      "toast.viewCopied": "表示リンクをコピーしました"
+    },
+    "ko": {
+      "title": "프로토콜 아틀라스 · Protocol Atlas",
+      "description": "프로토콜 아틀라스: HTTP, TCP/IP, 미디어, 하드웨어 버스, 산업 IoT, 보안 등 {n}개 프로토콜을 수록했습니다. 도메인·프로토콜 패밀리·OSI 계층별로 보고 계층, 포트, 하위 전송, 공식 표준을 확인하세요.",
+      "brand.name": "프로토콜 아틀라스",
+      "brand.sub": "Protocol Atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "언어 변경",
+      "theme.toLight": "라이트",
+      "theme.toDark": "다크",
+      "theme.aria": "색상 테마 전환",
+      "hero.eyebrow": "네트워크 · 미디어 · 하드웨어 · 산업 · 보안",
+      "hero.title": "모든 프로토콜을 한 페이지에서",
+      "hero.lede": "HTTP/3부터 I2C까지, BGP부터 HLS까지, Wi-Fi 7부터 IEC 61850까지. 이름·포트·표준 번호로 검색하고 계층, 하위 전송, 주요 용도, 공식 규격을 바로 확인하세요.",
+      "stat.protocols": "프로토콜",
+      "stat.categories": "도메인",
+      "stat.families": "패밀리",
+      "search.placeholder": "이름, 전체 이름, 포트, 표준 번호로 검색 (예: 443 / QUIC / I2C)",
+      "search.aria": "프로토콜 검색",
+      "filter.categories": "도메인으로 필터",
+      "filter.allCategories": "모든 도메인",
+      "filter.allFamilies": "모든 패밀리",
+      "filter.allLayers": "모든 계층",
+      "filter.allTransports": "모든 하위 전송",
+      "filter.allStatuses": "모든 상태",
+      "filter.status": "표준 상태로 필터",
+      "sort.aria": "정렬 기준",
+      "status.current": "현행",
+      "status.legacy": "레거시",
+      "status.deprecated": "폐기",
+      "sort.default": "기본순",
+      "sort.name": "이름순",
+      "sort.category": "도메인순",
+      "sort.layer": "계층순",
+      "result.all": "전체 {n}개 프로토콜 표시 중",
+      "result.filtered": "{n}개 프로토콜을 찾았습니다",
+      "result.layered": "계층별로 {n}개 표시 (여러 계층 항목은 각 계층에 나타납니다)",
+      "view.category": "도메인",
+      "view.family": "패밀리",
+      "view.layer": "계층도",
+      "view.list": "전체",
+      "view.aria": "보기 전환",
+      "action.clear": "필터 지우기",
+      "group.count": "{n}개",
+      "group.desc": "그룹 제목을 누르면 접을 수 있고, 전체 보기로 모든 항목, 카드로 상세 정보를 볼 수 있습니다.",
+      "group.expand": "전체 {n}개 보기",
+      "group.collapse": "접기",
+      "layer.title": "프로토콜 계층 보기",
+      "layer.intro": "상위 계층은 데이터를 하위 계층에 넘겨 캡슐화하고, 하위 계층은 주소·프레임·전기 신호를 덧붙입니다. 프로토콜을 누르면 상세 정보, 계층 이름을 누르면 해당 계층으로 필터됩니다.",
+      "layer.aria": "프로토콜 계층 보기",
+      "layer.model.aria": "계층 모델 전환",
+      "layer.model.osi": "OSI 7계층",
+      "layer.model.tcpip": "TCP/IP 4계층",
+      "layer.flow.send": "송신: 상위 → 하위, 계층별 캡슐화 ↓",
+      "layer.flow.recv": "수신: 하위 → 상위, 계층별 역캡슐화 ↑",
+      "layer.filterHint": "클릭하면 이 계층으로 필터",
+      "layer.empty": "현재 조건에서 이 계층에 프로토콜이 없습니다",
+      "layer.more": "전체 보기 +{n}",
+      "empty.title": "일치하는 프로토콜이 없습니다",
+      "empty.hint": "키워드를 짧게 하거나 필터를 지워 보세요.",
+      "drawer.kicker": "프로토콜 상세",
+      "drawer.close": "상세 닫기",
+      "card.spec": "규격 ↗",
+      "card.specTitle": "공식 규격 열기: {url}",
+      "fact.category": "도메인",
+      "fact.layer": "OSI 계층",
+      "fact.transport": "하위 전송",
+      "fact.ports": "주요 포트",
+      "section.families": "소속 패밀리",
+      "section.standard": "표준 번호",
+      "section.superseded": "대체 프로토콜",
+      "section.stack": "프로토콜 스택",
+      "section.tags": "키워드",
+      "section.related": "관련 프로토콜",
+      "section.spec": "공식 규격",
+      "btn.viewSpec": "공식 규격 열기 ↗",
+      "btn.copySpec": "규격 링크 복사",
+      "btn.copyEntry": "항목 복사",
+      "btn.copied": "복사됨",
+      "toast.entryCopied": "프로토콜 정보를 복사했습니다",
+      "toast.textCopyFailed": "복사하지 못했습니다. 텍스트를 직접 선택하세요",
+      "toast.noClipboard": "이 환경에서는 자동 복사를 사용할 수 없습니다",
+      "toast.specCopied": "규격 링크를 복사했습니다",
+      "toast.linkCopyFailed": "복사하지 못했습니다. 링크를 직접 복사하세요",
+      "toast.layerFiltered": "{layer}로 필터했습니다. '전체'에서 되돌릴 수 있습니다",
+      "note.machine": "기계 생성 번역입니다. GitHub에서 개선에 참여해 주세요.",
+      "note.fallback": "이 항목에는 아직 {lang} 설명이 없어 영어로 표시합니다.",
+      "copy.category": "도메인",
+      "copy.families": "패밀리",
+      "copy.layer": "계층",
+      "copy.transport": "하위 전송",
+      "copy.ports": "포트",
+      "copy.summary": "설명",
+      "copy.spec": "규격",
+      "footer.text": "데이터 출처: RFC Editor, IANA, IEEE, W3C, OASIS, 3GPP, ISO, ITU-T 및 각 프로토콜 표준화 기구. 항목은 계속 추가되며 누락·오류 제보를 환영합니다.",
+      "layer.cross": "복수 계층 / 계층 없음",
+      "filter.families": "패밀리로 필터",
+      "filter.layers": "계층으로 필터",
+      "filter.transports": "하위 전송으로 필터",
+      "filter.section": "프로토콜 필터",
+      "stat.aria": "사이트 통계",
+      "list.aria": "프로토콜 목록",
+      "group.toggle": "이 그룹 접기 또는 펼치기",
+      "group.collapseAll": "모두 접기",
+      "group.expandAll": "모두 펼치기",
+      "group.home": "주 영역: {cat}",
+      "action.copyLink": "보기 링크 복사",
+      "toast.viewCopied": "보기 링크를 복사했습니다"
+    },
+    "de": {
+      "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
+      "description": "Protokoll-Atlas: {n} Protokolle aus Netzwerk, Medien, Hardware-Bussen, Industrie-IoT und Sicherheit. Nach Domäne, Protokollfamilie und OSI-Schicht durchsuchen, inklusive Ports, Transport und offizieller Spezifikation.",
+      "brand.name": "Protokoll-Atlas",
+      "brand.sub": "Protocol Atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "Sprache wechseln",
+      "theme.toLight": "Hell",
+      "theme.toDark": "Dunkel",
+      "theme.aria": "Farbschema wechseln",
+      "hero.eyebrow": "NETZWERK · MEDIEN · HARDWARE · INDUSTRIE · SICHERHEIT",
+      "hero.title": "Alle Protokolle auf einer Seite",
+      "hero.lede": "Von HTTP/3 bis I2C, von BGP bis HLS, von Wi-Fi 7 bis IEC 61850. Nach Name, Port oder Standardnummer suchen und Schicht, Transport, Einsatzzweck sowie offizielle Spezifikation einsehen.",
+      "stat.protocols": "Protokolle",
+      "stat.categories": "Domänen",
+      "stat.families": "Familien",
+      "search.placeholder": "Name, Vollname, Port oder Standard suchen — z. B. 443 / QUIC / I2C",
+      "search.aria": "Protokolle durchsuchen",
+      "filter.categories": "Nach Domäne filtern",
+      "filter.allCategories": "Alle Domänen",
+      "filter.allFamilies": "Alle Familien",
+      "filter.allLayers": "Alle Schichten",
+      "filter.allTransports": "Alle Transporte",
+      "filter.allStatuses": "Alle Status",
+      "filter.status": "Nach Standardstatus filtern",
+      "sort.aria": "Sortierung",
+      "status.current": "Aktuell",
+      "status.legacy": "Altbestand",
+      "status.deprecated": "Veraltet",
+      "sort.default": "Standardsortierung",
+      "sort.name": "Name",
+      "sort.category": "Domäne",
+      "sort.layer": "Schicht",
+      "result.all": "Alle {n} Protokolle werden angezeigt",
+      "result.filtered": "{n} Protokolle gefunden",
+      "result.layered": "{n} Protokolle nach Schicht (Mehrschicht-Einträge erscheinen mehrfach)",
+      "view.category": "Domänen",
+      "view.family": "Familien",
+      "view.layer": "Schichten",
+      "view.list": "Alle",
+      "view.aria": "Ansicht",
+      "action.clear": "Filter zurücksetzen",
+      "group.count": "{n} Protokolle",
+      "group.desc": "Ein Klick auf den Gruppentitel klappt die Gruppe ein; Alle anzeigen zeigt die volle Liste, eine Karte die Details.",
+      "group.expand": "Alle {n} anzeigen",
+      "group.collapse": "Einklappen",
+      "layer.title": "Protokollschichten",
+      "layer.intro": "Jede Schicht reicht Daten nach unten weiter und kapselt sie; untere Schichten ergänzen Adressen, Frames und Signale. Klick auf ein Protokoll öffnet Details, Klick auf einen Schichtnamen filtert danach.",
+      "layer.aria": "Protokollschichten",
+      "layer.model.aria": "Schichtenmodell",
+      "layer.model.osi": "OSI, 7 Schichten",
+      "layer.model.tcpip": "TCP/IP, 4 Schichten",
+      "layer.flow.send": "Senden: oben → unten, gekapselt ↓",
+      "layer.flow.recv": "Empfangen: unten → oben, entkapselt ↑",
+      "layer.filterHint": "Klicken, um diese Schicht zu filtern",
+      "layer.empty": "Kein Protokoll in dieser Schicht bei aktuellen Filtern",
+      "layer.more": "Alle anzeigen +{n}",
+      "empty.title": "Kein passendes Protokoll",
+      "empty.hint": "Kürzeres Stichwort versuchen oder Filter zurücksetzen.",
+      "drawer.kicker": "Protokolldetails",
+      "drawer.close": "Details schließen",
+      "card.spec": "Spezifikation ↗",
+      "card.specTitle": "Offizielle Spezifikation öffnen: {url}",
+      "fact.category": "Domäne",
+      "fact.layer": "OSI-Schicht",
+      "fact.transport": "Transport",
+      "fact.ports": "Typische Ports",
+      "section.families": "Protokollfamilien",
+      "section.standard": "Standard",
+      "section.superseded": "Abgelöst durch",
+      "section.stack": "Protokollstapel",
+      "section.tags": "Schlagwörter",
+      "section.related": "Verwandte Protokolle",
+      "section.spec": "Offizielle Spezifikation",
+      "btn.viewSpec": "Offizielle Spezifikation öffnen ↗",
+      "btn.copySpec": "Link kopieren",
+      "btn.copyEntry": "Eintrag kopieren",
+      "btn.copied": "Kopiert",
+      "toast.entryCopied": "Protokoll kopiert",
+      "toast.textCopyFailed": "Kopieren fehlgeschlagen — Text manuell markieren",
+      "toast.noClipboard": "Zwischenablage ist hier nicht verfügbar",
+      "toast.specCopied": "Link zur Spezifikation kopiert",
+      "toast.linkCopyFailed": "Kopieren fehlgeschlagen — Link manuell kopieren",
+      "toast.layerFiltered": "Auf {layer} gefiltert; über „Alle“ zurück",
+      "note.machine": "Maschinell übersetzt — hilf mit, es auf GitHub zu verbessern.",
+      "note.fallback": "Noch keine {lang}-Beschreibung — Englisch wird angezeigt.",
+      "copy.category": "Domäne",
+      "copy.families": "Familien",
+      "copy.layer": "Schicht",
+      "copy.transport": "Transport",
+      "copy.ports": "Ports",
+      "copy.summary": "Beschreibung",
+      "copy.spec": "Spezifikation",
+      "footer.text": "Quellen: RFC Editor, IANA, IEEE, W3C, OASIS, 3GPP, ISO, ITU-T und die jeweiligen Standardisierungsgremien. Einträge werden laufend ergänzt; Hinweise auf Lücken und Fehler sind willkommen.",
+      "layer.cross": "Mehrschichtig / ohne Schicht",
+      "filter.families": "Nach Familie filtern",
+      "filter.layers": "Nach Schicht filtern",
+      "filter.transports": "Nach Transport filtern",
+      "filter.section": "Protokollfilter",
+      "stat.aria": "Seitenstatistik",
+      "list.aria": "Protokollliste",
+      "group.toggle": "Gruppe ein- oder ausklappen",
+      "group.collapseAll": "Alle einklappen",
+      "group.expandAll": "Alle aufklappen",
+      "group.home": "Heimbereich: {cat}",
+      "action.copyLink": "Ansichtslink kopieren",
+      "toast.viewCopied": "Ansichtslink kopiert"
+    },
+    "es": {
+      "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
+      "description": "Atlas de protocolos: {n} protocolos de red, medios, buses de hardware, IoT industrial y seguridad. Explora por dominio, familia de protocolos y capa OSI, con puertos, transporte y especificación oficial.",
+      "brand.name": "Atlas de protocolos",
+      "brand.sub": "Protocol Atlas",
+      "header.version": "v{v} · {n} protocols",
+      "header.lang": "Cambiar idioma",
+      "theme.toLight": "Claro",
+      "theme.toDark": "Oscuro",
+      "theme.aria": "Cambiar el tema de color",
+      "hero.eyebrow": "RED · MEDIOS · HARDWARE · INDUSTRIA · SEGURIDAD",
+      "hero.title": "Todos los protocolos, en una sola página",
+      "hero.lede": "De HTTP/3 a I2C, de BGP a HLS, de Wi-Fi 7 a IEC 61850. Busca por nombre, puerto o número de estándar y consulta las capas, el transporte, el uso típico y la especificación oficial.",
+      "stat.protocols": "Protocolos",
+      "stat.categories": "Dominios",
+      "stat.families": "Familias",
+      "search.placeholder": "Busca nombre, nombre completo, puerto o estándar — p. ej. 443 / QUIC / I2C",
+      "search.aria": "Buscar protocolos",
+      "filter.categories": "Filtrar por dominio",
+      "filter.allCategories": "Todos los dominios",
+      "filter.allFamilies": "Todas las familias",
+      "filter.allLayers": "Todas las capas",
+      "filter.allTransports": "Todos los transportes",
+      "filter.allStatuses": "Todos los estados",
+      "filter.status": "Filtrar por estado del estándar",
+      "sort.aria": "Orden",
+      "status.current": "Vigente",
+      "status.legacy": "Heredado",
+      "status.deprecated": "Obsoleto",
+      "sort.default": "Orden por defecto",
+      "sort.name": "Nombre",
+      "sort.category": "Dominio",
+      "sort.layer": "Capa",
+      "result.all": "Mostrando los {n} protocolos",
+      "result.filtered": "{n} protocolos encontrados",
+      "result.layered": "{n} protocolos por capa (las entradas multicapa aparecen en varias)",
+      "view.category": "Dominios",
+      "view.family": "Familias",
+      "view.layer": "Capas",
+      "view.list": "Todos",
+      "view.aria": "Vista",
+      "action.clear": "Limpiar filtros",
+      "group.count": "{n} protocolos",
+      "group.desc": "Haz clic en el título para contraer el grupo; usa Ver los N para la lista completa y abre una tarjeta para el detalle.",
+      "group.expand": "Ver los {n}",
+      "group.collapse": "Contraer",
+      "layer.title": "Vista por capas",
+      "layer.intro": "Cada capa entrega los datos a la inferior para encapsularlos; las capas bajas añaden direcciones, tramas y señales. Haz clic en un protocolo para ver el detalle o en el nombre de la capa para filtrar.",
+      "layer.aria": "Vista por capas",
+      "layer.model.aria": "Modelo de capas",
+      "layer.model.osi": "OSI, 7 capas",
+      "layer.model.tcpip": "TCP/IP, 4 capas",
+      "layer.flow.send": "Envío: arriba → abajo, encapsulando ↓",
+      "layer.flow.recv": "Recepción: abajo → arriba, desencapsulando ↑",
+      "layer.filterHint": "Haz clic para filtrar esta capa",
+      "layer.empty": "Ningún protocolo en esta capa con los filtros actuales",
+      "layer.more": "Ver todos +{n}",
+      "empty.title": "Ningún protocolo coincide",
+      "empty.hint": "Prueba con una palabra más corta o limpia los filtros.",
+      "drawer.kicker": "Detalle del protocolo",
+      "drawer.close": "Cerrar el detalle",
+      "card.spec": "Especificación ↗",
+      "card.specTitle": "Abrir la especificación oficial: {url}",
+      "fact.category": "Dominio",
+      "fact.layer": "Capa OSI",
+      "fact.transport": "Transporte",
+      "fact.ports": "Puertos habituales",
+      "section.families": "Familias de protocolos",
+      "section.standard": "Estándar",
+      "section.superseded": "Sustituido por",
+      "section.stack": "Pila de protocolos",
+      "section.tags": "Palabras clave",
+      "section.related": "Protocolos relacionados",
+      "section.spec": "Especificación oficial",
+      "btn.viewSpec": "Abrir la especificación oficial ↗",
+      "btn.copySpec": "Copiar enlace",
+      "btn.copyEntry": "Copiar entrada",
+      "btn.copied": "Copiado",
+      "toast.entryCopied": "Protocolo copiado",
+      "toast.textCopyFailed": "No se pudo copiar; selecciona el texto manualmente",
+      "toast.noClipboard": "El portapapeles no está disponible aquí",
+      "toast.specCopied": "Enlace de la especificación copiado",
+      "toast.linkCopyFailed": "No se pudo copiar; copia el enlace manualmente",
+      "toast.layerFiltered": "Filtrado por {layer}; vuelve con «Todos»",
+      "note.machine": "Traducción generada automáticamente; ayúdanos a mejorarla en GitHub.",
+      "note.fallback": "Aún no hay descripción en {lang}; se muestra en inglés.",
+      "copy.category": "Dominio",
+      "copy.families": "Familias",
+      "copy.layer": "Capa",
+      "copy.transport": "Transporte",
+      "copy.ports": "Puertos",
+      "copy.summary": "Descripción",
+      "copy.spec": "Especificación",
+      "footer.text": "Fuentes: RFC Editor, IANA, IEEE, W3C, OASIS, 3GPP, ISO, ITU-T y los organismos de normalización de cada protocolo. Las entradas se amplían continuamente; agradecemos correcciones y sugerencias.",
+      "layer.cross": "Multicapa / sin capa",
+      "filter.families": "Filtrar por familia",
+      "filter.layers": "Filtrar por capa",
+      "filter.transports": "Filtrar por transporte",
+      "filter.section": "Filtros de protocolos",
+      "stat.aria": "Estadísticas del sitio",
+      "list.aria": "Lista de protocolos",
+      "group.toggle": "Contraer o expandir este grupo",
+      "group.collapseAll": "Contraer todo",
+      "group.expandAll": "Expandir todo",
+      "group.home": "Área principal: {cat}",
+      "action.copyLink": "Copiar enlace de vista",
+      "toast.viewCopied": "Enlace de vista copiado"
+    }
+  },
+  "categories": {
+    "web": {
+      "zh": "Web 与互联网",
+      "en": "Web & Internet",
+      "ja": "Web とインターネット",
+      "ko": "웹과 인터넷",
+      "de": "Web & Internet",
+      "es": "Web e Internet"
+    },
+    "network": {
+      "zh": "网络分层",
+      "en": "Network layers",
+      "ja": "ネットワーク階層",
+      "ko": "네트워크 계층",
+      "de": "Netzwerkschichten",
+      "es": "Capas de red"
+    },
+    "media": {
+      "zh": "音视频与流媒体",
+      "en": "Media & streaming",
+      "ja": "音声・映像とストリーミング",
+      "ko": "미디어와 스트리밍",
+      "de": "Medien & Streaming",
+      "es": "Medios y streaming"
+    },
+    "hardware": {
+      "zh": "硬件与总线",
+      "en": "Hardware & buses",
+      "ja": "ハードウェアとバス",
+      "ko": "하드웨어와 버스",
+      "de": "Hardware & Busse",
+      "es": "Hardware y buses"
+    },
+    "industrial": {
+      "zh": "工业与物联网",
+      "en": "Industrial & IoT",
+      "ja": "産業と IoT",
+      "ko": "산업과 IoT",
+      "de": "Industrie & IoT",
+      "es": "Industria e IoT"
+    },
+    "security": {
+      "zh": "安全与认证",
+      "en": "Security & auth",
+      "ja": "セキュリティと認証",
+      "ko": "보안과 인증",
+      "de": "Sicherheit & Auth",
+      "es": "Seguridad y autenticación"
+    },
+    "app": {
+      "zh": "应用服务",
+      "en": "Application services",
+      "ja": "アプリケーションサービス",
+      "ko": "애플리케이션 서비스",
+      "de": "Anwendungsdienste",
+      "es": "Servicios de aplicación"
+    },
+    "storage": {
+      "zh": "存储与消息",
+      "en": "Storage & messaging",
+      "ja": "ストレージとメッセージング",
+      "ko": "스토리지와 메시징",
+      "de": "Speicher & Messaging",
+      "es": "Almacenamiento y mensajería"
+    },
+    "wireless": {
+      "zh": "无线通信",
+      "en": "Wireless",
+      "ja": "無線通信",
+      "ko": "무선 통신",
+      "de": "Funktechnik",
+      "es": "Inalámbrico"
+    },
+    "telecom": {
+      "zh": "电信与移动网络",
+      "en": "Telecom & cellular",
+      "ja": "通信とモバイル",
+      "ko": "통신과 이동통신",
+      "de": "Telekom & Mobilfunk",
+      "es": "Telecomunicaciones y móvil"
+    },
+    "industry": {
+      "zh": "行业专用",
+      "en": "Industry-specific",
+      "ja": "業界固有",
+      "ko": "산업 특화",
+      "de": "Branchenspezifisch",
+      "es": "Sector específico"
+    }
+  },
+  "categoryShorts": {
+    "web": {
+      "zh": "Web",
+      "en": "Web",
+      "ja": "Web",
+      "ko": "웹",
+      "de": "Web",
+      "es": "Web"
+    },
+    "network": {
+      "zh": "网络",
+      "en": "Network",
+      "ja": "NW",
+      "ko": "네트워크",
+      "de": "Netz",
+      "es": "Red"
+    },
+    "media": {
+      "zh": "音视频",
+      "en": "Media",
+      "ja": "メディア",
+      "ko": "미디어",
+      "de": "Medien",
+      "es": "Medios"
+    },
+    "hardware": {
+      "zh": "硬件",
+      "en": "Hardware",
+      "ja": "HW",
+      "ko": "하드웨어",
+      "de": "HW",
+      "es": "HW"
+    },
+    "industrial": {
+      "zh": "IoT",
+      "en": "IoT",
+      "ja": "IoT",
+      "ko": "IoT",
+      "de": "IoT",
+      "es": "IoT"
+    },
+    "security": {
+      "zh": "安全",
+      "en": "Security",
+      "ja": "セキュリティ",
+      "ko": "보안",
+      "de": "Sicherheit",
+      "es": "Seguridad"
+    },
+    "app": {
+      "zh": "应用",
+      "en": "App",
+      "ja": "アプリ",
+      "ko": "앱",
+      "de": "App",
+      "es": "App"
+    },
+    "storage": {
+      "zh": "存储",
+      "en": "Storage",
+      "ja": "ストレージ",
+      "ko": "스토리지",
+      "de": "Storage",
+      "es": "Storage"
+    },
+    "wireless": {
+      "zh": "无线",
+      "en": "Wireless",
+      "ja": "無線",
+      "ko": "무선",
+      "de": "Funk",
+      "es": "Inalámbrico"
+    },
+    "telecom": {
+      "zh": "电信",
+      "en": "Telecom",
+      "ja": "通信",
+      "ko": "통신",
+      "de": "Telekom",
+      "es": "Telecom"
+    },
+    "industry": {
+      "zh": "行业",
+      "en": "Industry",
+      "ja": "業界",
+      "ko": "산업",
+      "de": "Branche",
+      "es": "Sector"
+    }
+  },
+  "families": {
+    "http": {
+      "en": "HTTP family"
+    },
+    "rpc-api": {
+      "en": "RPC & APIs"
+    },
+    "tcpip": {
+      "en": "TCP/IP core"
+    },
+    "transport-enh": {
+      "en": "Transport enhancements"
+    },
+    "routing": {
+      "en": "Routing & label switching"
+    },
+    "switching": {
+      "en": "L2 & tunnels"
+    },
+    "wan": {
+      "en": "WAN & physical layer"
+    },
+    "sigtran": {
+      "en": "SIGTRAN"
+    },
+    "network-mgmt": {
+      "en": "Network telemetry"
+    },
+    "tsn": {
+      "en": "Time-sensitive networking"
+    },
+    "dns": {
+      "en": "Naming & discovery"
+    },
+    "time": {
+      "en": "Time synchronization"
+    },
+    "realtime-media": {
+      "en": "Real-time media transport"
+    },
+    "pro-audio": {
+      "en": "Professional AV networks"
+    },
+    "streaming": {
+      "en": "Adaptive streaming"
+    },
+    "codec": {
+      "en": "Codecs"
+    },
+    "serial-bus": {
+      "en": "Board-level serial buses"
+    },
+    "computer-bus": {
+      "en": "Expansion & storage buses"
+    },
+    "display-audio": {
+      "en": "Display & AV interfaces"
+    },
+    "automotive": {
+      "en": "Automotive & diagnostics"
+    },
+    "onchip": {
+      "en": "On-chip & die-to-die"
+    },
+    "industrial-ethernet": {
+      "en": "Industrial Ethernet"
+    },
+    "fieldbus": {
+      "en": "Fieldbus & PLC"
+    },
+    "iot": {
+      "en": "IoT protocols"
+    },
+    "wifi": {
+      "en": "Wi-Fi & short range"
+    },
+    "cellular": {
+      "en": "Cellular"
+    },
+    "lpwan": {
+      "en": "Low-power WAN"
+    },
+    "vpn": {
+      "en": "VPN & tunnelling"
+    },
+    "pki": {
+      "en": "Transport security & PKI"
+    },
+    "iot-security": {
+      "en": "Constrained device security"
+    },
+    "auth": {
+      "en": "AuthN & AuthZ"
+    },
+    "mail": {
+      "en": "Email"
+    },
+    "file-share": {
+      "en": "File sharing & sync"
+    },
+    "remote-desktop": {
+      "en": "Remote terminal & desktop"
+    },
+    "messaging": {
+      "en": "Chat & social"
+    },
+    "message-queue": {
+      "en": "Queues & caching"
+    },
+    "storage-network": {
+      "en": "Storage networks"
+    },
+    "object-storage": {
+      "en": "Object storage APIs"
+    },
+    "core-network": {
+      "en": "Core network signalling"
+    },
+    "access-network": {
+      "en": "Broadband access & optical"
+    },
+    "public-safety": {
+      "en": "Private mobile radio"
+    },
+    "aviation": {
+      "en": "Aviation & marine"
+    },
+    "medical": {
+      "en": "Healthcare"
+    },
+    "finance": {
+      "en": "Finance & payments"
+    },
+    "energy": {
+      "en": "Power & energy"
+    },
+    "building": {
+      "en": "Building automation"
+    }
+  },
+  "familyDescs": {
+    "http": {
+      "en": "Protocols, APIs and web formats carried over HTTP or tightly coupled to it"
+    },
+    "rpc-api": {
+      "en": "Remote procedure call and API interaction protocols"
+    },
+    "tcpip": {
+      "en": "Foundational transport and addressing protocols of the Internet stack"
+    },
+    "transport-enh": {
+      "en": "Transports improving reliability, multipath and latency on top of TCP/UDP"
+    },
+    "routing": {
+      "en": "Inter-domain, intra-domain, mobility, multicast and MPLS/SR routing"
+    },
+    "switching": {
+      "en": "Switching, aggregation, discovery, VLAN, OAM and overlay encapsulation"
+    },
+    "wan": {
+      "en": "Legacy WAN layer-2 and physical layer interface technologies"
+    },
+    "sigtran": {
+      "en": "Adaptation protocols carrying legacy SS7/ISDN signalling over IP"
+    },
+    "network-mgmt": {
+      "en": "Flow export, sampling and active network measurement"
+    },
+    "tsn": {
+      "en": "Time sync, traffic shaping and reliability for deterministic Ethernet"
+    },
+    "dns": {
+      "en": "Name resolution, privacy-preserving DNS and service discovery"
+    },
+    "time": {
+      "en": "Network clock synchronization protocols"
+    },
+    "realtime-media": {
+      "en": "RTP stack, flow control, NAT traversal and media signalling"
+    },
+    "pro-audio": {
+      "en": "IP audio, discovery, control and sync for studios and live production"
+    },
+    "streaming": {
+      "en": "HTTP streaming, segment packaging and broadcast delivery standards"
+    },
+    "codec": {
+      "en": "Media coding standards rather than standalone wire protocols"
+    },
+    "serial-bus": {
+      "en": "Low to medium speed serial buses between chips and peripherals"
+    },
+    "computer-bus": {
+      "en": "High-speed interconnects inside PCs, servers and storage"
+    },
+    "display-audio": {
+      "en": "Physical interfaces for displays, audio, cameras and stage control"
+    },
+    "automotive": {
+      "en": "Vehicle, commercial vehicle and avionics buses plus diagnostics"
+    },
+    "onchip": {
+      "en": "SoC internal buses, soft-core interconnects and chiplet interfaces"
+    },
+    "industrial-ethernet": {
+      "en": "Real-time industrial Ethernet and automation communication standards"
+    },
+    "fieldbus": {
+      "en": "Legacy fieldbuses, vendor PLC protocols and instrument communication"
+    },
+    "iot": {
+      "en": "Low-power devices, sensor networks, device management and IPv6 IoT"
+    },
+    "wifi": {
+      "en": "WLAN, Bluetooth, NFC, UWB and personal area networking"
+    },
+    "cellular": {
+      "en": "Radio access and core access protocols from 2G to 5G"
+    },
+    "lpwan": {
+      "en": "Long-range, low-rate, low-power IoT access technologies"
+    },
+    "vpn": {
+      "en": "Encrypted tunnels, remote access and network transition mechanisms"
+    },
+    "pki": {
+      "en": "TLS stack, certificate hierarchies, revocation and transparency"
+    },
+    "iot-security": {
+      "en": "Lightweight security protocols for IoT and CoAP"
+    },
+    "auth": {
+      "en": "Authentication, single sign-on, tokens and zero-trust identity"
+    },
+    "mail": {
+      "en": "Mail transfer, retrieval, body formats and anti-spoofing"
+    },
+    "file-share": {
+      "en": "Remote file access, transfer and code synchronization"
+    },
+    "remote-desktop": {
+      "en": "Remote login, graphical desktops and desktop IPC"
+    },
+    "messaging": {
+      "en": "Chat, presence, end-to-end encryption and federated social"
+    },
+    "message-queue": {
+      "en": "Publish-subscribe, message brokers and cache access"
+    },
+    "storage-network": {
+      "en": "Block storage, SAN, RDMA and distributed storage"
+    },
+    "object-storage": {
+      "en": "HTTP-based cloud and object storage interfaces"
+    },
+    "core-network": {
+      "en": "Mobile core, PSTN and media gateway signalling"
+    },
+    "access-network": {
+      "en": "Optical transport, PON, DSL and cable access standards"
+    },
+    "public-safety": {
+      "en": "Digital trunking and public safety radio standards"
+    },
+    "aviation": {
+      "en": "Avionics buses, surveillance links and marine electronics"
+    },
+    "medical": {
+      "en": "Medical imaging, clinical data exchange and integration profiles"
+    },
+    "finance": {
+      "en": "Payments, securities trading, cards and trade messaging"
+    },
+    "energy": {
+      "en": "Grid automation, charging, demand response, solar and metering"
+    },
+    "building": {
+      "en": "Building control, lighting and metering bus standards"
+    }
+  },
+  "layerDescs": {
+    "L7": {
+      "en": "Provides network services to applications: HTTP, SMTP, DNS, MQTT."
+    },
+    "L6": {
+      "en": "Data representation, encryption and compression: TLS, X.509, MIME, codecs."
+    },
+    "L5": {
+      "en": "Establishing, maintaining and ending sessions: IKEv2, SOCKS5, NAS."
+    },
+    "L4": {
+      "en": "End-to-end reliable or low-latency transport: TCP, UDP, QUIC, SCTP."
+    },
+    "L3": {
+      "en": "Addressing, packet forwarding and routing: IP, ICMP, BGP, OSPF, IPsec."
+    },
+    "L2": {
+      "en": "Framing and medium access: Ethernet, VLAN, Wi-Fi, PPP, MACsec."
+    },
+    "L1": {
+      "en": "Electrical, mechanical and signalling details: UART, RS-485, USB, HDMI, CAN."
+    },
+    "app": {
+      "en": "Merges the top three OSI layers; carries HTTP, DNS, SMTP, MQTT."
+    },
+    "transport": {
+      "en": "TCP, UDP, QUIC and SCTP for host-to-host communication."
+    },
+    "internet": {
+      "en": "IP, ICMP, BGP and OSPF for addressing and routing."
+    },
+    "link": {
+      "en": "Merges the OSI physical and data link layers: Ethernet, Wi-Fi, ARP."
+    }
+  }
+}

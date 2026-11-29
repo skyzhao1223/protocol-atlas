@@ -1,0 +1,50 @@
+{
+  "name": "protocol-atlas-data",
+  "version": "1.5.0",
+  "description": "A structured catalogue of 499 network, media, hardware and industry protocols",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skyzhao1223/protocol-atlas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skyzhao1223/protocol-atlas/issues"
+  },
+  "homepage": "https://github.com/skyzhao1223/protocol-atlas#readme",
+  "files": [
+    "index.js",
+    "data/protocols.json",
+    "data/families.json",
+    "data/categories.json",
+    "data/i18n.json",
+    "data/schema.json",
+    "README.md",
+    "README.zh.md",
+    "CONTRIBUTING.md",
+    "CONTRIBUTING.en.md",
+    "CHANGELOG.md",
+    "SPEC-AUDIT.md",
+    "LICENSE",
+    "DATA-LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "validate": "node scripts/validate.js",
+    "check-links": "node scripts/check-links.js",
+    "sync": "node scripts/sync-sources.js",
+    "audit-specs": "node scripts/audit-specs.js",
+    "test": "node scripts/test.js && node scripts/validate.js && node scripts/build.js",
+    "assign": "node scripts/assign-primary.js"
+  },
+  "keywords": [
+    "protocol",
+    "network",
+    "reference",
+    "catalogue",
+    "osi"
+  ],
+  "engines": {
+    "node": ">=14"
+  }
+}

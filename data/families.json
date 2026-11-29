@@ -1,0 +1,278 @@
+{
+  "http": {
+    "label": "HTTP 家族",
+    "desc": "以 HTTP 为承载或与其紧耦合的协议、API 与 Web 形态",
+    "color": "#4f8cff",
+    "primaryCategory": "web"
+  },
+  "rpc-api": {
+    "label": "RPC 与 API",
+    "desc": "远程过程调用与 API 交互协议",
+    "color": "#60a5fa",
+    "primaryCategory": "web"
+  },
+  "tcpip": {
+    "label": "TCP/IP 核心",
+    "desc": "互联网协议栈的基础传输与寻址协议",
+    "color": "#00b8a9",
+    "primaryCategory": "network"
+  },
+  "transport-enh": {
+    "label": "传输层增强",
+    "desc": "在 TCP/UDP 之上改进可靠性、多路径与时延的传输协议",
+    "color": "#65a30d",
+    "primaryCategory": "network"
+  },
+  "routing": {
+    "label": "路由与标签转发",
+    "desc": "自治系统、内部网关、移动性、组播与 MPLS/SR 路由协议",
+    "color": "#0891b2",
+    "primaryCategory": "network"
+  },
+  "switching": {
+    "label": "二层与隧道",
+    "desc": "交换、聚合、发现、VLAN、OAM 与 overlay 封装协议",
+    "color": "#0e7490",
+    "primaryCategory": "network"
+  },
+  "wan": {
+    "label": "广域网与物理层",
+    "desc": "传统广域网二层与物理层接口技术",
+    "color": "#475569",
+    "primaryCategory": "network"
+  },
+  "sigtran": {
+    "label": "SIGTRAN 信令",
+    "desc": "在 IP 网络上承载传统 SS7/ISDN 信令的适配协议",
+    "color": "#be185d",
+    "primaryCategory": "telecom"
+  },
+  "network-mgmt": {
+    "label": "网络测量与管理",
+    "desc": "流量导出、采样与主动网络测量协议",
+    "color": "#0f766e",
+    "primaryCategory": "app"
+  },
+  "tsn": {
+    "label": "时间敏感网络",
+    "desc": "确定性以太网的时间同步、流量整形与可靠性机制",
+    "color": "#0d9488",
+    "primaryCategory": "network"
+  },
+  "dns": {
+    "label": "域名与发现",
+    "desc": "域名解析、隐私化 DNS 与网络服务发现协议",
+    "color": "#0284c7",
+    "primaryCategory": "network"
+  },
+  "time": {
+    "label": "时间同步",
+    "desc": "网络时钟同步协议",
+    "color": "#7c3aed",
+    "primaryCategory": "network"
+  },
+  "realtime-media": {
+    "label": "实时音视频传输",
+    "desc": "RTP 栈、流控制、NAT 穿透与信令协议",
+    "color": "#f59e0b",
+    "primaryCategory": "media"
+  },
+  "pro-audio": {
+    "label": "专业音视频网络",
+    "desc": "演播室与现场制作中的 IP 音频、发现、控制和同步",
+    "color": "#f97316",
+    "primaryCategory": "media"
+  },
+  "streaming": {
+    "label": "自适应流媒体",
+    "desc": "HTTP 流媒体、分片封装与广播传输标准",
+    "color": "#d97706",
+    "primaryCategory": "media"
+  },
+  "codec": {
+    "label": "音视频编码",
+    "desc": "媒体编解码标准，非独立线协议",
+    "color": "#ea580c",
+    "primaryCategory": "media"
+  },
+  "serial-bus": {
+    "label": "板级串行总线",
+    "desc": "芯片与外设之间的低速到中速串行总线",
+    "color": "#8b5cf6",
+    "primaryCategory": "hardware"
+  },
+  "computer-bus": {
+    "label": "计算机扩展与存储总线",
+    "desc": "PC、服务器与存储设备内部高速互连",
+    "color": "#7c3aed",
+    "primaryCategory": "hardware"
+  },
+  "display-audio": {
+    "label": "显示与专业音视频接口",
+    "desc": "显示、音频、相机与舞台控制物理接口",
+    "color": "#a855f7",
+    "primaryCategory": "hardware"
+  },
+  "automotive": {
+    "label": "车载网络与诊断",
+    "desc": "汽车、商用车与航空电子总线及诊断协议",
+    "color": "#c026d3",
+    "primaryCategory": "hardware"
+  },
+  "onchip": {
+    "label": "片上与芯片间互连",
+    "desc": "SoC 内部总线、软核互连与芯粒接口",
+    "color": "#9333ea",
+    "primaryCategory": "hardware"
+  },
+  "industrial-ethernet": {
+    "label": "工业以太网",
+    "desc": "实时工业以太网与自动化通信标准",
+    "color": "#10b981",
+    "primaryCategory": "industrial"
+  },
+  "fieldbus": {
+    "label": "现场总线与 PLC",
+    "desc": "传统现场总线、PLC 专有协议与仪表通信",
+    "color": "#059669",
+    "primaryCategory": "industrial"
+  },
+  "iot": {
+    "label": "物联网协议",
+    "desc": "低功耗设备、传感网、设备管理与 IPv6 物联网协议",
+    "color": "#14b8a6",
+    "primaryCategory": "industrial"
+  },
+  "wifi": {
+    "label": "Wi-Fi 与短距无线",
+    "desc": "无线局域网、蓝牙、NFC、UWB 与个人局域网协议",
+    "color": "#06b6d4",
+    "primaryCategory": "wireless"
+  },
+  "cellular": {
+    "label": "蜂窝网络",
+    "desc": "2G 到 5G 移动通信空口与核心网接入协议",
+    "color": "#0ea5e9",
+    "primaryCategory": "wireless"
+  },
+  "lpwan": {
+    "label": "低功耗广域网",
+    "desc": "长距离、低速率、低功耗物联网接入技术",
+    "color": "#22c55e",
+    "primaryCategory": "wireless"
+  },
+  "vpn": {
+    "label": "VPN 与隧道",
+    "desc": "加密隧道、远程接入与网络过渡机制",
+    "color": "#ef4444",
+    "primaryCategory": "security"
+  },
+  "pki": {
+    "label": "传输安全与 PKI",
+    "desc": "TLS 栈、证书体系、吊销状态与透明度",
+    "color": "#dc2626",
+    "primaryCategory": "security"
+  },
+  "iot-security": {
+    "label": "受限设备安全",
+    "desc": "面向 IoT 与 CoAP 的轻量安全协议",
+    "color": "#e11d48",
+    "primaryCategory": "security"
+  },
+  "auth": {
+    "label": "认证与授权",
+    "desc": "身份验证、单点登录、令牌与零信任身份协议",
+    "color": "#e11d48",
+    "primaryCategory": "security"
+  },
+  "mail": {
+    "label": "电子邮件",
+    "desc": "邮件传输、收取、正文格式与反伪造机制",
+    "color": "#f43f5e",
+    "primaryCategory": "app"
+  },
+  "file-share": {
+    "label": "文件共享与同步",
+    "desc": "远程文件访问、传输与代码同步协议",
+    "color": "#6366f1",
+    "primaryCategory": "app"
+  },
+  "remote-desktop": {
+    "label": "远程终端与桌面",
+    "desc": "远程登录、图形桌面与桌面进程通信",
+    "color": "#4f46e5",
+    "primaryCategory": "app"
+  },
+  "messaging": {
+    "label": "即时通讯与社交",
+    "desc": "聊天、在线状态、端到端加密与联邦社交",
+    "color": "#8b5cf6",
+    "primaryCategory": "app"
+  },
+  "message-queue": {
+    "label": "消息队列与缓存",
+    "desc": "发布订阅、消息中间件与缓存访问协议",
+    "color": "#818cf8",
+    "primaryCategory": "storage"
+  },
+  "storage-network": {
+    "label": "存储网络",
+    "desc": "块存储、SAN、RDMA 与分布式存储协议",
+    "color": "#4f46e5",
+    "primaryCategory": "storage"
+  },
+  "object-storage": {
+    "label": "对象存储 API",
+    "desc": "基于 HTTP 的云与对象存储接口",
+    "color": "#4338ca",
+    "primaryCategory": "storage"
+  },
+  "core-network": {
+    "label": "核心网信令",
+    "desc": "移动核心网、传统电话网与媒体网关信令",
+    "color": "#d946ef",
+    "primaryCategory": "telecom"
+  },
+  "access-network": {
+    "label": "宽带接入与光传输",
+    "desc": "光传送、PON、DSL 与有线宽带接入标准",
+    "color": "#c026d3",
+    "primaryCategory": "telecom"
+  },
+  "public-safety": {
+    "label": "专网与公共安全",
+    "desc": "数字集群与公共安全无线电标准",
+    "color": "#e11d48",
+    "primaryCategory": "telecom"
+  },
+  "aviation": {
+    "label": "航空与航海",
+    "desc": "航空电子总线、监视通信与航海电子设备协议",
+    "color": "#0ea5e9",
+    "primaryCategory": "industry"
+  },
+  "medical": {
+    "label": "医疗健康",
+    "desc": "医学影像、临床数据交换与系统集成标准",
+    "color": "#14b8a6",
+    "primaryCategory": "industry"
+  },
+  "finance": {
+    "label": "金融与支付",
+    "desc": "支付、证券交易、银行卡与贸易报文标准",
+    "color": "#f59e0b",
+    "primaryCategory": "industry"
+  },
+  "energy": {
+    "label": "电力与能源",
+    "desc": "电网自动化、充电、需求响应、光伏与智能电表协议",
+    "color": "#eab308",
+    "primaryCategory": "industry"
+  },
+  "building": {
+    "label": "楼宇自动化",
+    "desc": "楼宇控制、照明与仪表总线标准",
+    "color": "#84cc16",
+    "primaryCategory": "industrial"
+  }
+}

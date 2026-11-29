@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="协议图谱：收录 HTTP、TCP/IP、音视频、硬件总线、工业物联网、安全认证等 499 种协议。按领域、协议族与 OSI 分层浏览，查看层级、端口、承载方式与官方标准链接。">
+  <title>协议图谱 · Protocol Atlas</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="协议图谱 · Protocol Atlas">
+  <meta property="og:url" content="REPO_URL">
+  <meta property="og:title" content="协议图谱 · Protocol Atlas">
+  <meta property="og:description" content="499 种协议的层级、端口、承载方式与官方规范。按领域、协议族与 OSI 分层浏览。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="协议图谱 · Protocol Atlas">
+  <meta name="twitter:description" content="499 种协议的层级、端口、承载方式与官方规范。按领域、协议族与 OSI 分层浏览。">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">P</span>
+      <div>
+        <strong data-i18n="brand.name">协议图谱</strong>
+        <small data-i18n="brand.sub">Protocol Atlas</small>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span id="versionTag" class="version">v1.5.0 · 499 protocols</span>
+      <div class="lang-wrap">
+        <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18"></path>
+          <path d="M12 3c2.6 2.4 4 5.5 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.5-4-9s1.4-6.6 4-9z"></path>
+        </svg>
+        <select id="langSelect" class="lang-select" aria-label="切换语言"></select>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换深浅色主题">深色</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">网络 · 音视频 · 硬件 · 工业 · 安全</p>
+        <h1 data-i18n="hero.title">所有协议，一个页面查清</h1>
+        <p class="lede" data-i18n="hero.lede">从 HTTP/3 到 I2C，从 BGP 到 HLS，从 Wi-Fi 7 到 IEC 61850。搜索名称、端口或标准号，快速查看协议分层、承载方式、典型用途与官方规范。</p>
+      </div>
+      <div class="hero-meta" aria-label="站点统计" data-i18n-aria-label="stat.aria">
+        <div><strong id="statProtocols">499</strong><span data-i18n="stat.protocols">协议条目</span></div>
+        <div><strong id="statCategories">11</strong><span data-i18n="stat.categories">协议领域</span></div>
+        <div><strong id="statFamilies">46</strong><span data-i18n="stat.families">协议族</span></div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="协议筛选" data-i18n-aria-label="filter.section">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="搜索协议名、全称、端口或标准号，例如 443 / QUIC / I2C" aria-label="搜索协议" data-i18n-placeholder="search.placeholder" data-i18n-aria-label="search.aria">
+        <kbd>/</kbd>
+      </div>
+
+      <div class="filters">
+        <div id="categoryFilters" class="chips" role="group" aria-label="按领域筛选" data-i18n-aria-label="filter.categories"></div>
+        <div class="selects">
+          <select id="familyFilter" aria-label="按协议族筛选" data-i18n-aria-label="filter.families"><option value="">全部协议族</option></select>
+          <select id="layerFilter" aria-label="按 OSI 层级筛选" data-i18n-aria-label="filter.layers"><option value="">全部层级</option></select>
+          <select id="transportFilter" aria-label="按承载方式筛选" data-i18n-aria-label="filter.transports"><option value="">全部承载</option></select>
+          <select id="statusFilter" aria-label="按标准状态筛选" data-i18n-aria-label="filter.status">
+            <option value="">全部状态</option>
+            <option value="current">现行</option>
+            <option value="legacy">遗留</option>
+            <option value="deprecated">已废弃</option>
+          </select>
+          <select id="sortBy" aria-label="排序方式" data-i18n-aria-label="sort.aria">
+            <option value="default">默认排序</option>
+            <option value="name">按名称</option>
+            <option value="category">按领域</option>
+            <option value="layer">按层级</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-bar">
+        <span id="resultCount" aria-live="polite">显示全部 499 个协议</span>
+        <div class="result-actions">
+          <div class="view-switch" role="group" aria-label="视图切换" data-i18n-aria-label="view.aria">
+            <button type="button" class="view-btn active" data-view="category" aria-pressed="true" data-i18n="view.category">领域</button>
+            <button type="button" class="view-btn" data-view="family" aria-pressed="false" data-i18n="view.family">协议族</button>
+            <button type="button" class="view-btn" data-view="layer" aria-pressed="false" data-i18n="view.layer">分层图</button>
+            <button type="button" class="view-btn" data-view="list" aria-pressed="false" data-i18n="view.list">平铺</button>
+          </div>
+          <button id="toggleGroups" class="link-btn" type="button" hidden>全部收起</button>
+          <button id="clearFilters" class="link-btn" type="button" data-i18n="action.clear">清除筛选</button>
+          <button id="copyLink" class="link-btn" type="button" data-i18n="action.copyLink">复制视图链接</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="layerView" class="layer-view" hidden aria-label="协议分层视图" data-i18n-aria-label="layer.aria">
+      <div class="layer-intro">
+        <div>
+          <h2 data-i18n="layer.title">协议分层视图</h2>
+          <p data-i18n="layer.intro">上层把数据交给下层封装，下层逐层加上地址、帧头与电信号。点击协议查看详情，点击层名可筛选该层。</p>
+        </div>
+        <div class="model-switch" role="group" aria-label="分层模型切换" data-i18n-aria-label="layer.model.aria">
+          <button type="button" class="model-btn active" data-model="osi" aria-pressed="true" data-i18n="layer.model.osi">OSI 七层</button>
+          <button type="button" class="model-btn" data-model="tcpip" aria-pressed="false" data-i18n="layer.model.tcpip">TCP/IP 四层</button>
+        </div>
+      </div>
+      <div class="flow-hint"><span data-i18n="layer.flow.send">发送：上层 → 下层，逐层封装 ↓</span><span data-i18n="layer.flow.recv">接收：下层 → 上层，逐层解封 ↑</span></div>
+      <div id="layerStack" class="layer-stack"></div>
+    </section>
+
+    <section id="grid" class="grid" aria-label="协议列表" data-i18n-aria-label="list.aria"></section>
+    <section id="empty" class="empty" hidden>
+      <strong data-i18n="empty.title">没有找到匹配的协议</strong>
+      <span data-i18n="empty.hint">试试更短的关键词，或清除筛选条件。</span>
+    </section>
+  </main>
+
+  <div id="scrim" class="scrim" aria-hidden="true"></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert>
+    <div class="drawer-head">
+      <span class="drawer-kicker" data-i18n="drawer.kicker">协议详情</span>
+      <button id="closeDrawer" class="close-btn" type="button" aria-label="关闭详情" data-i18n-aria-label="drawer.close">×</button>
+    </div>
+    <div id="drawerBody"></div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <span data-i18n="footer.text">数据来源：RFC Editor、IANA、IEEE、W3C、OASIS、3GPP、ISO、ITU-T 及各协议官方标准组织。条目持续扩充，若发现遗漏或错误欢迎反馈。</span>
+    <span id="footerRepo"></span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
