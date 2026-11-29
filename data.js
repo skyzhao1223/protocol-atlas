@@ -157,7 +157,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "报告错误",
         "empty.report": "报告缺失协议",
         "action.backTop": "回到顶部",
-        "skip.content": "跳到主要内容"
+        "skip.content": "跳到主要内容",
+        "footer.license": "许可证：",
+        "toast.deepLinkFound": "已打开 {name} 的详情",
+        "toast.deepLinkMissing": "未找到该协议，链接可能已过期"
       },
       "en": {
         "title": "Protocol Atlas · Every network protocol in one place",
@@ -272,7 +275,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Report an error",
         "empty.report": "Report a missing protocol",
         "action.backTop": "Back to top",
-        "skip.content": "Skip to content"
+        "skip.content": "Skip to content",
+        "footer.license": "License:",
+        "toast.deepLinkFound": "Opened details for {name}",
+        "toast.deepLinkMissing": "Protocol not found; this link may be outdated"
       },
       "ja": {
         "title": "プロトコル図鑑 · Protocol Atlas",
@@ -387,7 +393,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "訂正を報告",
         "empty.report": "未収録プロトコルを報告",
         "action.backTop": "トップへ戻る",
-        "skip.content": "コンテンツへスキップ"
+        "skip.content": "コンテンツへスキップ",
+        "footer.license": "ライセンス：",
+        "toast.deepLinkFound": "{name} の詳細を開きました",
+        "toast.deepLinkMissing": "プロトコルが見つかりません。リンクが古い可能性があります"
       },
       "ko": {
         "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -502,7 +511,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "오류 신고",
         "empty.report": "누락된 프로토콜 신고",
         "action.backTop": "맨 위로",
-        "skip.content": "본문으로 건너뛰기"
+        "skip.content": "본문으로 건너뛰기",
+        "footer.license": "라이선스:",
+        "toast.deepLinkFound": "{name} 상세 정보를 열었습니다",
+        "toast.deepLinkMissing": "프로토콜을 찾을 수 없습니다. 링크가 오래된 것일 수 있습니다"
       },
       "de": {
         "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -617,7 +629,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Fehler melden",
         "empty.report": "Fehlendes Protokoll melden",
         "action.backTop": "Nach oben",
-        "skip.content": "Zum Inhalt springen"
+        "skip.content": "Zum Inhalt springen",
+        "footer.license": "Lizenz:",
+        "toast.deepLinkFound": "Details für {name} geöffnet",
+        "toast.deepLinkMissing": "Protokoll nicht gefunden; der Link ist möglicherweise veraltet"
       },
       "es": {
         "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -732,7 +747,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Informar de un error",
         "empty.report": "Informar de un protocolo ausente",
         "action.backTop": "Volver arriba",
-        "skip.content": "Saltar al contenido"
+        "skip.content": "Saltar al contenido",
+        "footer.license": "Licencia:",
+        "toast.deepLinkFound": "Detalles de {name} abiertos",
+        "toast.deepLinkMissing": "No se encontró el protocolo; el enlace puede estar obsoleto"
       }
     },
     "categories": {

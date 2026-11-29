@@ -17,6 +17,11 @@ function repoUrl(pkg) {
   return value.replace(/^git\+/, '').replace(/\.git$/, '');
 }
 
+function pagesUrl(repo) {
+  const match = /^https:\/\/github\.com\/([^/]+)\/([^/]+)$/i.exec(repo);
+  return match ? 'https://' + match[1].toLowerCase() + '.github.io/' + match[2] + '/' : repo;
+}
+
 function familyCategoryCounts(protocols) {
   const counts = {};
   protocols.forEach(function (p) {
@@ -89,8 +94,10 @@ function buildStandalone(dataSource, repo) {
     throw new Error('index.html markers not found; cannot build standalone.html');
   }
 
+  const pages = pagesUrl(repo);
   const out = html
-    .replace('content="REPO_URL"', function () { return 'content="' + repo + '"'; })
+    .replace('content="PAGES_URL"', function () { return 'content="' + pages + '"'; })
+    .replace('href="PAGES_URL"', function () { return 'href="' + pages + '"'; })
     .replace(cssTag, function () { return '<style>\n' + css + '\n</style>'; })
     .replace(jsTag, function () {
       return '<script>\n' + dataSource.replace(/^\/\* Generated[^\n]*\n/, '') + '\n</script>\n  <script>\n' + app + '\n</script>';

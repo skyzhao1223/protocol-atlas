@@ -49,6 +49,8 @@
     footerIssues: document.getElementById('footerIssues'),
     emptyReport: document.getElementById('emptyReport'),
     backTop: document.getElementById('backTop'),
+    footerLicenseCode: document.getElementById('footerLicenseCode'),
+    footerLicenseData: document.getElementById('footerLicenseData'),
     grid: document.getElementById('grid'),
     empty: document.getElementById('empty'),
     drawer: document.getElementById('drawer'),
@@ -444,6 +446,8 @@
       el.emptyReport.href = url + '/issues/new?template=missing-protocol.md';
       el.emptyReport.hidden = false;
     }
+    if (el.footerLicenseCode) el.footerLicenseCode.href = url + '/blob/main/LICENSE';
+    if (el.footerLicenseData) el.footerLicenseData.href = url + '/blob/main/DATA-LICENSE';
   }
 
   function getFiltered() {
@@ -1173,6 +1177,15 @@
   render();
   try {
     var deepId = new URLSearchParams(window.location.search).get('id');
-    if (deepId && ALL.some(function (p) { return p.id === deepId; })) openDrawer(deepId);
+    if (deepId) {
+      var target = ALL.find(function (p) { return p.id === deepId; });
+      if (target) {
+        openDrawer(deepId);
+        toast(t('toast.deepLinkFound', { name: target.name }));
+      } else {
+        toast(t('toast.deepLinkMissing'));
+        window.history.replaceState(null, '', buildShareUrl(null));
+      }
+    }
   } catch (err) {}
 })();

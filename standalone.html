@@ -10,7 +10,8 @@
   <meta name="theme-color" content="#2563eb">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="协议图谱 · Protocol Atlas">
-  <meta property="og:url" content="https://github.com/skyzhao1223/protocol-atlas">
+  <meta property="og:url" content="https://skyzhao1223.github.io/protocol-atlas/">
+  <link id="canonicalLink" rel="canonical" href="https://skyzhao1223.github.io/protocol-atlas/">
   <meta property="og:title" content="协议图谱 · Protocol Atlas">
   <meta property="og:description" content="499 种协议的层级、端口、承载方式与官方规范。按领域、协议族与 OSI 分层浏览。">
   <meta name="twitter:card" content="summary">
@@ -979,6 +980,8 @@ footer a:hover { text-decoration: underline; }
 }
 .icon-link:hover { color: var(--accent); border-color: var(--accent); }
 .footer-link { margin-right: 10px; }
+.footer-license { margin-right: 10px; }
+.footer-license a { color: var(--accent); }
 .empty .link-btn { display: inline-block; margin-top: 10px; }
 .back-top {
   position: fixed;
@@ -1127,6 +1130,7 @@ footer a:hover { text-decoration: underline; }
   <footer>
     <span data-i18n="footer.text">数据来源：RFC Editor、IANA、IEEE、W3C、OASIS、3GPP、ISO、ITU-T 及各协议官方标准组织。条目持续扩充，若发现遗漏或错误欢迎反馈。</span>
     <a id="footerIssues" class="footer-link" href="#" target="_blank" rel="noopener noreferrer" hidden data-i18n="footer.issues">报告问题</a>
+    <span class="footer-license"><span data-i18n="footer.license">许可证：</span><a id="footerLicenseCode" href="#" target="_blank" rel="noopener noreferrer">MIT</a> · <a id="footerLicenseData" href="#" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>
     <span id="footerRepo"></span>
   </footer>
 
@@ -1289,7 +1293,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "报告错误",
         "empty.report": "报告缺失协议",
         "action.backTop": "回到顶部",
-        "skip.content": "跳到主要内容"
+        "skip.content": "跳到主要内容",
+        "footer.license": "许可证：",
+        "toast.deepLinkFound": "已打开 {name} 的详情",
+        "toast.deepLinkMissing": "未找到该协议，链接可能已过期"
       },
       "en": {
         "title": "Protocol Atlas · Every network protocol in one place",
@@ -1404,7 +1411,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Report an error",
         "empty.report": "Report a missing protocol",
         "action.backTop": "Back to top",
-        "skip.content": "Skip to content"
+        "skip.content": "Skip to content",
+        "footer.license": "License:",
+        "toast.deepLinkFound": "Opened details for {name}",
+        "toast.deepLinkMissing": "Protocol not found; this link may be outdated"
       },
       "ja": {
         "title": "プロトコル図鑑 · Protocol Atlas",
@@ -1519,7 +1529,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "訂正を報告",
         "empty.report": "未収録プロトコルを報告",
         "action.backTop": "トップへ戻る",
-        "skip.content": "コンテンツへスキップ"
+        "skip.content": "コンテンツへスキップ",
+        "footer.license": "ライセンス：",
+        "toast.deepLinkFound": "{name} の詳細を開きました",
+        "toast.deepLinkMissing": "プロトコルが見つかりません。リンクが古い可能性があります"
       },
       "ko": {
         "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -1634,7 +1647,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "오류 신고",
         "empty.report": "누락된 프로토콜 신고",
         "action.backTop": "맨 위로",
-        "skip.content": "본문으로 건너뛰기"
+        "skip.content": "본문으로 건너뛰기",
+        "footer.license": "라이선스:",
+        "toast.deepLinkFound": "{name} 상세 정보를 열었습니다",
+        "toast.deepLinkMissing": "프로토콜을 찾을 수 없습니다. 링크가 오래된 것일 수 있습니다"
       },
       "de": {
         "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -1749,7 +1765,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Fehler melden",
         "empty.report": "Fehlendes Protokoll melden",
         "action.backTop": "Nach oben",
-        "skip.content": "Zum Inhalt springen"
+        "skip.content": "Zum Inhalt springen",
+        "footer.license": "Lizenz:",
+        "toast.deepLinkFound": "Details für {name} geöffnet",
+        "toast.deepLinkMissing": "Protokoll nicht gefunden; der Link ist möglicherweise veraltet"
       },
       "es": {
         "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -1864,7 +1883,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "btn.report": "Informar de un error",
         "empty.report": "Informar de un protocolo ausente",
         "action.backTop": "Volver arriba",
-        "skip.content": "Saltar al contenido"
+        "skip.content": "Saltar al contenido",
+        "footer.license": "Licencia:",
+        "toast.deepLinkFound": "Detalles de {name} abiertos",
+        "toast.deepLinkMissing": "No se encontró el protocolo; el enlace puede estar obsoleto"
       }
     },
     "categories": {
@@ -19243,6 +19265,8 @@ window.PROTOCOL_ATLAS_DATA = {
     footerIssues: document.getElementById('footerIssues'),
     emptyReport: document.getElementById('emptyReport'),
     backTop: document.getElementById('backTop'),
+    footerLicenseCode: document.getElementById('footerLicenseCode'),
+    footerLicenseData: document.getElementById('footerLicenseData'),
     grid: document.getElementById('grid'),
     empty: document.getElementById('empty'),
     drawer: document.getElementById('drawer'),
@@ -19638,6 +19662,8 @@ window.PROTOCOL_ATLAS_DATA = {
       el.emptyReport.href = url + '/issues/new?template=missing-protocol.md';
       el.emptyReport.hidden = false;
     }
+    if (el.footerLicenseCode) el.footerLicenseCode.href = url + '/blob/main/LICENSE';
+    if (el.footerLicenseData) el.footerLicenseData.href = url + '/blob/main/DATA-LICENSE';
   }
 
   function getFiltered() {
@@ -20367,7 +20393,16 @@ window.PROTOCOL_ATLAS_DATA = {
   render();
   try {
     var deepId = new URLSearchParams(window.location.search).get('id');
-    if (deepId && ALL.some(function (p) { return p.id === deepId; })) openDrawer(deepId);
+    if (deepId) {
+      var target = ALL.find(function (p) { return p.id === deepId; });
+      if (target) {
+        openDrawer(deepId);
+        toast(t('toast.deepLinkFound', { name: target.name }));
+      } else {
+        toast(t('toast.deepLinkMissing'));
+        window.history.replaceState(null, '', buildShareUrl(null));
+      }
+    }
   } catch (err) {}
 })();
 

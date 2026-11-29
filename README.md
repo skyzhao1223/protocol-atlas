@@ -38,7 +38,7 @@ UI strings, domain names and family names all live in `data/i18n.json`.
 
 The chosen language is remembered in `localStorage`, and `?lang=ja` works as a deep link. A first visit follows the browser language and defaults to English when nothing matches.
 
-Every locale needs all 113 UI keys; the validator reports anything missing. Domain names are required in every locale, family names only in English.
+Every locale needs all 116 UI keys; the validator reports anything missing. Domain names are required in every locale, family names only in English.
 
 ## Quick start
 
@@ -67,12 +67,12 @@ It is a **discovery tool**: it never writes to `protocols.json`. Candidates are 
 
 ## Deployment
 
-The site is static. At runtime it only needs `index.html`, `styles.css`, `app.js`, `data.js`, `standalone.html` and `favicon.svg`.
+The site is static. At runtime it only needs `index.html`, `styles.css`, `app.js`, `data.js`, `standalone.html`, `favicon.svg` and `404.html`.
 
 With GitHub Pages:
 
 1. Repository Settings → Pages → Source: **GitHub Actions**
-2. A push to `main` runs `.github/workflows/deploy.yml`, which builds and publishes just those six files
+2. A push to `main` runs `.github/workflows/deploy.yml`, which builds and publishes just those seven files
 3. Replace the placeholder `repository` in `package.json` with the real repo URL and rebuild. This single field feeds the page footer, the npm metadata and the licence attribution; `bugs` and `homepage` use the same placeholder owner/repo.
 
 CI (`.github/workflows/ci.yml`) validates and builds on every push and pull request, then fails if `data.js` or `standalone.html` is out of date with the data source — editing `data/*.json` without rebuilding breaks the build on purpose.
