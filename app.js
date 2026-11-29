@@ -45,6 +45,10 @@
     clearFilters: document.getElementById('clearFilters'),
     copyLink: document.getElementById('copyLink'),
     densityToggle: document.getElementById('densityToggle'),
+    headerRepoLink: document.getElementById('headerRepoLink'),
+    footerIssues: document.getElementById('footerIssues'),
+    emptyReport: document.getElementById('emptyReport'),
+    backTop: document.getElementById('backTop'),
     grid: document.getElementById('grid'),
     empty: document.getElementById('empty'),
     drawer: document.getElementById('drawer'),
@@ -286,6 +290,11 @@
     if (el.search) el.search.setAttribute('aria-label', t('search.aria'));
     if (el.langSelect) el.langSelect.setAttribute('aria-label', t('header.lang'));
     if (el.densityToggle) el.densityToggle.textContent = densityLabel();
+    if (el.headerRepoLink) {
+      el.headerRepoLink.setAttribute('aria-label', t('header.github'));
+      el.headerRepoLink.title = t('header.github');
+    }
+    if (el.backTop) el.backTop.setAttribute('aria-label', t('action.backTop'));
     applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
   }
 
@@ -411,6 +420,9 @@
     el.footerRepo.innerHTML = '';
     if (!url) {
       el.footerRepo.hidden = true;
+      if (el.headerRepoLink) el.headerRepoLink.hidden = true;
+      if (el.footerIssues) el.footerIssues.hidden = true;
+      if (el.emptyReport) el.emptyReport.hidden = true;
       return;
     }
     var link = document.createElement('a');
@@ -420,6 +432,18 @@
     link.textContent = 'GitHub ↗';
     el.footerRepo.hidden = false;
     el.footerRepo.appendChild(link);
+    if (el.headerRepoLink) {
+      el.headerRepoLink.href = url;
+      el.headerRepoLink.hidden = false;
+    }
+    if (el.footerIssues) {
+      el.footerIssues.href = url + '/issues/new/choose';
+      el.footerIssues.hidden = false;
+    }
+    if (el.emptyReport) {
+      el.emptyReport.href = url + '/issues/new?template=missing-protocol.md';
+      el.emptyReport.hidden = false;
+    }
   }
 
   function getFiltered() {
@@ -820,6 +844,7 @@
         '<div class="drawer-actions">' +
           '<button type="button" class="btn" id="copySpec">' + escapeHtml(t('btn.copySpec')) + '</button>' +
           '<button type="button" class="btn" id="copyProtocol">' + escapeHtml(t('btn.copyEntry')) + '</button>' +
+          '<a class="btn" id="reportEntry" href="' + escapeHtml(reportUrl(p)) + '" target="' + specTarget() + '"' + specRel() + '>' + escapeHtml(t('btn.report')) + '</a>' +
         '</div>' +
       '</div>';
 
@@ -1031,6 +1056,14 @@
         applyDensity(density === 'compact' ? 'comfortable' : 'compact');
       });
     }
+    if (el.backTop) {
+      window.addEventListener('scroll', function () {
+        el.backTop.hidden = window.scrollY < 600;
+      }, { passive: true });
+      el.backTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
 
     el.langSelect.addEventListener('change', function (e) {
       setLocale(e.target.value);
@@ -1079,6 +1112,11 @@
     if (id) params.set('id', id);
     var base = window.location.href.split('#')[0].split('?')[0];
     return base + (params.toString() ? '?' + params.toString() : '');
+  }
+
+  function reportUrl(p) {
+    var base = (DATA.repo || '') + '/issues/new?template=correction.md';
+    return base + '&title=' + encodeURIComponent('[Fix] ' + p.name + ' (' + p.id + ')');
   }
 
   function initFromUrl() {

@@ -147,7 +147,13 @@
       "action.copyLink": "复制视图链接",
       "toast.viewCopied": "视图链接已复制",
       "action.compact": "紧凑",
-      "action.comfortable": "舒适"
+      "action.comfortable": "舒适",
+      "header.github": "GitHub 仓库",
+      "footer.issues": "报告问题",
+      "btn.report": "报告错误",
+      "empty.report": "报告缺失协议",
+      "action.backTop": "回到顶部",
+      "skip.content": "跳到主要内容"
     },
     "en": {
       "title": "Protocol Atlas · Every network protocol in one place",
@@ -256,7 +262,13 @@
       "action.copyLink": "Copy view link",
       "toast.viewCopied": "View link copied",
       "action.compact": "Compact",
-      "action.comfortable": "Comfortable"
+      "action.comfortable": "Comfortable",
+      "header.github": "GitHub repository",
+      "footer.issues": "Report an issue",
+      "btn.report": "Report an error",
+      "empty.report": "Report a missing protocol",
+      "action.backTop": "Back to top",
+      "skip.content": "Skip to content"
     },
     "ja": {
       "title": "プロトコル図鑑 · Protocol Atlas",
@@ -365,7 +377,13 @@
       "action.copyLink": "表示リンクをコピー",
       "toast.viewCopied": "表示リンクをコピーしました",
       "action.compact": "コンパクト",
-      "action.comfortable": "ゆったり"
+      "action.comfortable": "ゆったり",
+      "header.github": "GitHub リポジトリ",
+      "footer.issues": "問題を報告",
+      "btn.report": "訂正を報告",
+      "empty.report": "未収録プロトコルを報告",
+      "action.backTop": "トップへ戻る",
+      "skip.content": "コンテンツへスキップ"
     },
     "ko": {
       "title": "프로토콜 아틀라스 · Protocol Atlas",
@@ -474,7 +492,13 @@
       "action.copyLink": "보기 링크 복사",
       "toast.viewCopied": "보기 링크를 복사했습니다",
       "action.compact": "간결하게",
-      "action.comfortable": "넉넉하게"
+      "action.comfortable": "넉넉하게",
+      "header.github": "GitHub 저장소",
+      "footer.issues": "문제 신고",
+      "btn.report": "오류 신고",
+      "empty.report": "누락된 프로토콜 신고",
+      "action.backTop": "맨 위로",
+      "skip.content": "본문으로 건너뛰기"
     },
     "de": {
       "title": "Protokoll-Atlas · Alle Netzwerkprotokolle an einem Ort",
@@ -583,7 +607,13 @@
       "action.copyLink": "Ansichtslink kopieren",
       "toast.viewCopied": "Ansichtslink kopiert",
       "action.compact": "Kompakt",
-      "action.comfortable": "Bequem"
+      "action.comfortable": "Bequem",
+      "header.github": "GitHub-Repository",
+      "footer.issues": "Problem melden",
+      "btn.report": "Fehler melden",
+      "empty.report": "Fehlendes Protokoll melden",
+      "action.backTop": "Nach oben",
+      "skip.content": "Zum Inhalt springen"
     },
     "es": {
       "title": "Atlas de protocolos · Todos los protocolos en un solo lugar",
@@ -692,7 +722,13 @@
       "action.copyLink": "Copiar enlace de vista",
       "toast.viewCopied": "Enlace de vista copiado",
       "action.compact": "Compacto",
-      "action.comfortable": "Cómodo"
+      "action.comfortable": "Cómodo",
+      "header.github": "Repositorio de GitHub",
+      "footer.issues": "Informar de un problema",
+      "btn.report": "Informar de un error",
+      "empty.report": "Informar de un protocolo ausente",
+      "action.backTop": "Volver arriba",
+      "skip.content": "Saltar al contenido"
     }
   },
   "categories": {

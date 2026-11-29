@@ -14,6 +14,7 @@ All notable changes to this project are documented here.
 - The static version tag in `index.html` matches `package.json`, and `validate.js` now fails when it drifts.
 - Header and filter dropdowns use a custom chevron with consistent hover/focus states; the language picker has a globe icon.
 - Removed the onboarding sentence under the first domain group; it read like that group's description and duplicated the visible collapse controls.
+- Added a visible GitHub link in the header, issue-reporting links in the footer, empty state and detail drawer, a back-to-top button and a keyboard skip link.
 
 ### Added
 
