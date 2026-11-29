@@ -13,6 +13,7 @@ All notable changes to this project are documented here.
 - Corrected 180+ specification links to actual official spec pages (ISO, IEC, 3GPP, IEEE, ETSI and others) and backfilled standard identifiers for most of them; the remaining gaps are listed in `SPEC-AUDIT.md`.
 - The static version tag in `index.html` matches `package.json`, and `validate.js` now fails when it drifts.
 - Header and filter dropdowns use a custom chevron with consistent hover/focus states; the language picker has a globe icon.
+- Removed the onboarding sentence under the first domain group; it read like that group's description and duplicated the visible collapse controls.
 
 ### Added
 

@@ -541,7 +541,7 @@
     var order = Object.keys(CATEGORIES).filter(function (k) { return byCat[k] && byCat[k].length; });
     state.groupKeys = order.map(function (key) { return 'cat-' + key; });
 
-    el.grid.innerHTML = order.map(function (catKey, index) {
+    el.grid.innerHTML = order.map(function (catKey) {
       var items = byCat[catKey];
       var famItems = {};
       items.forEach(function (p) {
@@ -562,7 +562,6 @@
         title: categoryLabel(catKey),
         color: CATEGORIES[catKey].color,
         count: items.length,
-        desc: index === 0 ? t('group.desc') : '',
         className: 'category-group',
         body: famOrder.map(function (fid) {
           return subgroupHtml(catKey, fid, famItems[fid]);

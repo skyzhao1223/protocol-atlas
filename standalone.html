@@ -1166,7 +1166,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "视图切换",
         "action.clear": "清除筛选",
         "group.count": "{n} 个协议",
-        "group.desc": "点击分组标题可收起，点「展开全部」查看完整列表，点卡片看细节。",
         "group.expand": "展开全部 {n} 个",
         "group.collapse": "收起",
         "layer.title": "协议分层视图",
@@ -1276,7 +1275,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "View",
         "action.clear": "Clear filters",
         "group.count": "{n} protocols",
-        "group.desc": "Click a group title to collapse it, use Show all for the full list, open a card for details.",
         "group.expand": "Show all {n}",
         "group.collapse": "Collapse",
         "layer.title": "Protocol layer view",
@@ -1386,7 +1384,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "表示の切り替え",
         "action.clear": "絞り込みを解除",
         "group.count": "{n} 件",
-        "group.desc": "グループ名をクリックすると折りたためます。すべて表示で全件、カードで詳細を確認できます。",
         "group.expand": "全 {n} 件を表示",
         "group.collapse": "折りたたむ",
         "layer.title": "プロトコル階層ビュー",
@@ -1496,7 +1493,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "보기 전환",
         "action.clear": "필터 지우기",
         "group.count": "{n}개",
-        "group.desc": "그룹 제목을 누르면 접을 수 있고, 전체 보기로 모든 항목, 카드로 상세 정보를 볼 수 있습니다.",
         "group.expand": "전체 {n}개 보기",
         "group.collapse": "접기",
         "layer.title": "프로토콜 계층 보기",
@@ -1606,7 +1602,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "Ansicht",
         "action.clear": "Filter zurücksetzen",
         "group.count": "{n} Protokolle",
-        "group.desc": "Ein Klick auf den Gruppentitel klappt die Gruppe ein; Alle anzeigen zeigt die volle Liste, eine Karte die Details.",
         "group.expand": "Alle {n} anzeigen",
         "group.collapse": "Einklappen",
         "layer.title": "Protokollschichten",
@@ -1716,7 +1711,6 @@ window.PROTOCOL_ATLAS_DATA = {
         "view.aria": "Vista",
         "action.clear": "Limpiar filtros",
         "group.count": "{n} protocolos",
-        "group.desc": "Haz clic en el título para contraer el grupo; usa Ver los N para la lista completa y abre una tarjeta para el detalle.",
         "group.expand": "Ver los {n}",
         "group.collapse": "Contraer",
         "layer.title": "Vista por capas",
@@ -19652,7 +19646,7 @@ window.PROTOCOL_ATLAS_DATA = {
     var order = Object.keys(CATEGORIES).filter(function (k) { return byCat[k] && byCat[k].length; });
     state.groupKeys = order.map(function (key) { return 'cat-' + key; });
 
-    el.grid.innerHTML = order.map(function (catKey, index) {
+    el.grid.innerHTML = order.map(function (catKey) {
       var items = byCat[catKey];
       var famItems = {};
       items.forEach(function (p) {
@@ -19673,7 +19667,6 @@ window.PROTOCOL_ATLAS_DATA = {
         title: categoryLabel(catKey),
         color: CATEGORIES[catKey].color,
         count: items.length,
-        desc: index === 0 ? t('group.desc') : '',
         className: 'category-group',
         body: famOrder.map(function (fid) {
           return subgroupHtml(catKey, fid, famItems[fid]);
