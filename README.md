@@ -28,7 +28,7 @@ UI strings, domain names and family names all live in `data/i18n.json`.
 | Code | Language | UI | Protocol descriptions |
 |---|---|---|---|
 | `zh` | 中文 | ✅ | ✅ original |
-| `en` | English | ✅ | ✅ partly human-written, the rest flagged as generated |
+| `en` | English | ✅ | ✅ 45 reviewed, the other 454 flagged as template-generated |
 | `ja` | 日本語 | ✅ | a few entries translated, rest fall back to English |
 | `ko` | 한국어 | ✅ | a few entries translated, rest fall back to English |
 | `de` | Deutsch | ✅ | a few entries translated, rest fall back to English |
@@ -67,12 +67,12 @@ It is a **discovery tool**: it never writes to `protocols.json`. Candidates are 
 
 ## Deployment
 
-The site is static. At runtime it only needs `index.html`, `styles.css`, `app.js`, `data.js`, `standalone.html`, `favicon.svg` and `404.html`.
+The site is static. At runtime it only needs `index.html`, `styles.css`, `app.js`, `data.js`, `standalone.html`, `favicon.svg`, `404.html`, `catalog.html`, `sitemap.xml`, `robots.txt`, `og-image.png` and `manifest.webmanifest`.
 
 With GitHub Pages:
 
 1. Repository Settings → Pages → Source: **GitHub Actions**
-2. A push to `main` runs `.github/workflows/deploy.yml`, which builds and publishes just those seven files
+2. A push to `main` runs `.github/workflows/deploy.yml`, which builds and publishes the static site files
 3. Replace the placeholder `repository` in `package.json` with the real repo URL and rebuild. This single field feeds the page footer, the npm metadata and the licence attribution; `bugs` and `homepage` use the same placeholder owner/repo.
 
 CI (`.github/workflows/ci.yml`) validates and builds on every push and pull request, then fails if `data.js` or `standalone.html` is out of date with the data source — editing `data/*.json` without rebuilding breaks the build on purpose.

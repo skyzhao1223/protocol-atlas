@@ -89,7 +89,8 @@ function buildDeployIndex(pages) {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const out = html
     .replace('content="PAGES_URL"', function () { return 'content="' + pages + '"'; })
-    .replace('href="PAGES_URL"', function () { return 'href="' + pages + '"'; });
+    .replace('href="PAGES_URL"', function () { return 'href="' + pages + '"'; })
+    .replace(/content="OG_IMAGE_URL"/g, function () { return 'content="' + pages + 'og-image.png"'; });
   fs.writeFileSync(path.join(dir, 'index.html'), out);
 }
 
@@ -108,6 +109,7 @@ function buildStandalone(dataSource, repo) {
   const out = html
     .replace('content="PAGES_URL"', function () { return 'content="' + pages + '"'; })
     .replace('href="PAGES_URL"', function () { return 'href="' + pages + '"'; })
+    .replace(/content="OG_IMAGE_URL"/g, function () { return 'content="' + pages + 'og-image.png"'; })
     .replace(cssTag, function () { return '<style>\n' + css + '\n</style>'; })
     .replace(jsTag, function () {
       return '<script>\n' + dataSource.replace(/^\/\* Generated[^\n]*\n/, '') + '\n</script>\n  <script>\n' + app + '\n</script>';

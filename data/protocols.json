@@ -162,12 +162,11 @@
       "http"
     ],
     "status": "current",
-    "summaryEn": "WebTransport (WebTransport Protocol) is a Web and Internet protocol at the application layer over QUIC/HTTP3 (common ports: 443).",
+    "summaryEn": "A QUIC-based web transport API offering low-latency bidirectional streams and unreliable datagrams with independent streams and connection migration.",
     "dependsOn": [
       "http3",
       "quic"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "webrtc",
@@ -246,12 +245,11 @@
       "rpc-api"
     ],
     "status": "current",
-    "summaryEn": "gRPC (gRPC Remote Procedure Call) is a Web and Internet protocol at the application layer over HTTP/2 (common ports: 80/443).",
+    "summaryEn": "A high-performance RPC framework using HTTP/2 and Protocol Buffers, with strongly typed service definitions, streaming calls and generated client code.",
     "dependsOn": [
       "http2",
       "protobuf"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "graphql",
@@ -273,9 +271,8 @@
       "rpc-api"
     ],
     "status": "current",
-    "summaryEn": "GraphQL (GraphQL Query Language) is a Web and Internet protocol at the application layer over HTTP (common ports: 80/443).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A query language and runtime that lets clients request exactly the fields they need from an API through a typed schema.",
+    "dependsOn": []
   },
   {
     "id": "sse",
@@ -946,11 +943,10 @@
     "standard": "RFC 7348",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "VXLAN (Virtual Extensible LAN) is a networking protocol across layers L2/L3 over UDP (common ports: 4789).",
+    "summaryEn": "An overlay protocol that encapsulates Ethernet frames in UDP packets, extending Layer 2 networks across Layer 3 boundaries with 24-bit identifiers.",
     "dependsOn": [
       "udp"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "gre",
@@ -1205,11 +1201,10 @@
       "realtime-media"
     ],
     "status": "current",
-    "summaryEn": "RTMP (Real-Time Messaging Protocol) is an audio/video and streaming protocol at the application layer over TCP (common ports: 1935).",
+    "summaryEn": "A TCP-based protocol for delivering low-latency live audio, video and data between encoders, media servers and players.",
     "dependsOn": [
       "tcp"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "rtmps",
@@ -1908,9 +1903,8 @@
       "storage-network"
     ],
     "status": "current",
-    "summaryEn": "NVMe (Non-Volatile Memory Express) is a hardware and bus protocol across layers L3/L7 over PCIe.",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A high-performance protocol for accessing solid-state storage over PCIe with deep queues and low latency; NVMe-oF extends it over networks.",
+    "dependsOn": []
   },
   {
     "id": "i2s",
@@ -2611,11 +2605,10 @@
     "standard": "RFC 7252",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "CoAP (Constrained Application Protocol) is an industrial automation and IoT protocol at the application layer over UDP (common ports: 5683/5684).",
+    "summaryEn": "A lightweight application-layer protocol for constrained devices and IoT, using UDP with a request/response model and optional DTLS security.",
     "dependsOn": [
       "udp"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "lorawan",
@@ -3014,11 +3007,10 @@
     "standard": "RFC 4301",
     "org": "IETF",
     "status": "legacy",
-    "summaryEn": "IPsec (Internet Protocol Security) is a security and authentication protocol at the network layer over IP (common ports: 500/4500).",
+    "summaryEn": "A suite of protocols that encrypts and authenticates IP packets, providing secure VPN tunnels with ESP/AH and IKE key exchange.",
     "dependsOn": [
       "ipv4"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "ikev2",
@@ -3322,9 +3314,8 @@
     "standard": "RFC 6749",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "OAuth 2.0 (OAuth 2.0 Authorization Framework) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "An authorization framework that lets applications obtain limited access to a user resources through access tokens instead of sharing passwords.",
+    "dependsOn": []
   },
   {
     "id": "oidc",
@@ -3369,9 +3360,8 @@
     ],
     "org": "OASIS",
     "status": "current",
-    "summaryEn": "SAML 2.0 (Security Assertion Markup Language 2.0) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "An XML-based standard for exchanging authentication and authorization assertions between an identity provider and a service provider.",
+    "dependsOn": []
   },
   {
     "id": "jwt",
@@ -3394,9 +3384,8 @@
     "standard": "RFC 7519",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "JWT (JSON Web Token) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A compact, signed token format for transmitting claims between parties, commonly used to carry identity and authorization information.",
+    "dependsOn": []
   },
   {
     "id": "x509",
@@ -3494,11 +3483,10 @@
     "standard": "RFC 4033",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "DNSSEC (DNS Security Extensions) is a security and authentication protocol at the application layer over TCP/UDP (common ports: 53).",
+    "summaryEn": "A set of DNS extensions that sign resource records in a chain of trust, letting resolvers verify that answers have not been forged.",
     "dependsOn": [
       "dns"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "smtp",
@@ -3708,9 +3696,8 @@
       "file-share"
     ],
     "status": "current",
-    "summaryEn": "SMB (Server Message Block) is an application services protocol at the application layer over TCP (common ports: 445).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A network file and printer sharing protocol providing authenticated access to shared files, named pipes and remote services.",
+    "dependsOn": []
   },
   {
     "id": "nfs",
@@ -3733,11 +3720,10 @@
     "standard": "RFC 7530",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "NFS (Network File System) is an application services protocol at the application layer over TCP/UDP (common ports: 2049).",
+    "summaryEn": "A distributed file-system protocol that lets a client mount and access files on a remote server as if they were local.",
     "dependsOn": [
       "oncrpc"
-    ],
-    "summaryEnGenerated": true
+    ]
   },
   {
     "id": "telnet",
@@ -4060,9 +4046,8 @@
     "standard": "RFC 3261",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "SIP (Session Initiation Protocol) is an application services protocol at the application layer over TCP/UDP (common ports: 5060/5061).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A signalling protocol for setting up, modifying and terminating real-time multimedia sessions such as VoIP calls and video conferences.",
+    "dependsOn": []
   },
   {
     "id": "h323",
@@ -4191,9 +4176,8 @@
     "standard": "RFC 7143",
     "org": "IETF",
     "status": "current",
-    "summaryEn": "iSCSI (Internet Small Computer Systems Interface) is a storage and messaging protocol at the application layer over TCP (common ports: 3260).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A storage networking protocol that transports SCSI commands over TCP/IP, presenting remote block devices as local disks.",
+    "dependsOn": []
   },
   {
     "id": "fibrechannel",
@@ -4362,9 +4346,8 @@
       "message-queue"
     ],
     "status": "current",
-    "summaryEn": "Kafka Protocol (Apache Kafka Wire Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 9092).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A distributed event-streaming platform that stores records in durable partitioned logs and lets consumers replay and process them at scale.",
+    "dependsOn": []
   },
   {
     "id": "amqp",
@@ -4385,9 +4368,8 @@
       "message-queue"
     ],
     "status": "current",
-    "summaryEn": "AMQP (Advanced Message Queuing Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 5672).",
+    "summaryEn": "An open messaging protocol for queues, exchanges and routing, enabling reliable asynchronous communication between applications and brokers.",
     "dependsOn": [],
-    "summaryEnGenerated": true,
     "standard": "OASIS AMQP 1.0 (ISO/IEC 19464:2014)"
   },
   {
@@ -4456,9 +4438,8 @@
       "message-queue"
     ],
     "status": "current",
-    "summaryEn": "RESP (REdis Serialization Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 6379).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "An in-memory data store used as a cache, message broker and key-value database, supporting strings, lists, sets, hashes and streams.",
+    "dependsOn": []
   },
   {
     "id": "memcached",
@@ -5412,9 +5393,8 @@
     ],
     "org": "W3C",
     "status": "current",
-    "summaryEn": "SOAP (Simple Object Access Protocol) is a Web and Internet protocol at the application layer over HTTP (common ports: 80/443).",
-    "dependsOn": [],
-    "summaryEnGenerated": true
+    "summaryEn": "A structured XML messaging protocol with a strict envelope and WSDL contracts, used for formal, transactional web-service integrations.",
+    "dependsOn": []
   },
   {
     "id": "jsonrpc",

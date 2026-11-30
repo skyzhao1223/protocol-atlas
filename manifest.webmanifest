@@ -1,0 +1,13 @@
+{
+  "name": "Protocol Atlas · 协议图谱",
+  "short_name": "Protocol Atlas",
+  "description": "A searchable catalogue of 499 network, media, hardware and industry protocols.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

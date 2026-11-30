@@ -28,7 +28,7 @@
 | 代码 | 语言 | 界面 | 协议说明 |
 |---|---|---|---|
 | `zh` | 中文 | ✅ | ✅ 原始中文 |
-| `en` | English | ✅ | ✅ 英文（部分为人工撰写，其余标记为机器生成） |
+| `en` | English | ✅ | ✅ 45 条人工审校，其余 454 条标记为模板生成 |
 | `ja` | 日本語 | ✅ | 少量条目已翻译，其余回退到英文 |
 | `ko` | 한국어 | ✅ | 少量条目已翻译，其余回退到英文 |
 | `de` | Deutsch | ✅ | 少量条目已翻译，其余回退到英文 |
@@ -71,12 +71,12 @@ npm run audit-specs         # 重新生成 SPEC-AUDIT.md（规范链接待修清
 
 ## 部署
 
-站点是纯静态文件，运行时只需要 `index.html`、`styles.css`、`app.js`、`data.js`、`standalone.html`、`favicon.svg`、`404.html`.
+站点是纯静态文件，运行时只需要 `index.html`、`styles.css`、`app.js`、`data.js`、`standalone.html`、`favicon.svg`、`404.html`、`catalog.html`、`sitemap.xml`、`robots.txt`、`og-image.png`、`manifest.webmanifest`.
 
 用 GitHub Pages：
 
 1. 仓库 Settings → Pages → Source 选 **GitHub Actions**
-2. 推到 `main` 会触发 `.github/workflows/deploy.yml`：先构建，再只把这 7 个文件发布出去
+2. 推到 `main` 会触发 `.github/workflows/deploy.yml`：先构建，再只发布站点所需的静态文件
 3. 把 `package.json` 里占位的 `repository` 换成真实仓库地址后重新构建。页脚链接、npm 元信息和许可署名都取自这一处；`bugs` 与 `homepage` 使用同一组占位 owner/repo。
 
 CI（`.github/workflows/ci.yml`）在每次 push 和 PR 上跑校验与构建，并检查 `data.js`、`standalone.html` 是否与数据源同步——改了 `data/*.json` 但忘了 build 会直接失败。

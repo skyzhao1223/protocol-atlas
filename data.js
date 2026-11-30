@@ -1794,12 +1794,11 @@ window.PROTOCOL_ATLAS_DATA = {
         "http"
       ],
       "status": "current",
-      "summaryEn": "WebTransport (WebTransport Protocol) is a Web and Internet protocol at the application layer over QUIC/HTTP3 (common ports: 443).",
+      "summaryEn": "A QUIC-based web transport API offering low-latency bidirectional streams and unreliable datagrams with independent streams and connection migration.",
       "dependsOn": [
         "http3",
         "quic"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "Web 与互联网",
       "categoryShort": "Web",
       "color": "#4f8cff",
@@ -1807,7 +1806,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "HTTP 家族"
       ],
-      "searchText": "webtransport webtransport webtransport protocol web l7 quic/http3 443 基于 http/3 的低延迟客户端-服务器通信，支持可靠流与不可靠数据报。 webtransport (webtransport protocol) is a web and internet protocol at the application layer over quic/http3 (common ports: 443).  web realtime quic datagram  http 家族"
+      "searchText": "webtransport webtransport webtransport protocol web l7 quic/http3 443 基于 http/3 的低延迟客户端-服务器通信，支持可靠流与不可靠数据报。 a quic-based web transport api offering low-latency bidirectional streams and unreliable datagrams with independent streams and connection migration.  web realtime quic datagram  http 家族"
     },
     {
       "id": "webrtc",
@@ -1903,12 +1902,11 @@ window.PROTOCOL_ATLAS_DATA = {
         "rpc-api"
       ],
       "status": "current",
-      "summaryEn": "gRPC (gRPC Remote Procedure Call) is a Web and Internet protocol at the application layer over HTTP/2 (common ports: 80/443).",
+      "summaryEn": "A high-performance RPC framework using HTTP/2 and Protocol Buffers, with strongly typed service definitions, streaming calls and generated client code.",
       "dependsOn": [
         "http2",
         "protobuf"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "Web 与互联网",
       "categoryShort": "Web",
       "color": "#4f8cff",
@@ -1917,7 +1915,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "HTTP 家族",
         "RPC 与 API"
       ],
-      "searchText": "grpc grpc grpc remote procedure call web l7 http/2 80/443 基于 http/2 与 protocol buffers 的高性能 rpc 框架。 grpc (grpc remote procedure call) is a web and internet protocol at the application layer over http/2 (common ports: 80/443).  web rpc protobuf api  http 家族 rpc 与 api"
+      "searchText": "grpc grpc grpc remote procedure call web l7 http/2 80/443 基于 http/2 与 protocol buffers 的高性能 rpc 框架。 a high-performance rpc framework using http/2 and protocol buffers, with strongly typed service definitions, streaming calls and generated client code.  web rpc protobuf api  http 家族 rpc 与 api"
     },
     {
       "id": "graphql",
@@ -1939,9 +1937,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "rpc-api"
       ],
       "status": "current",
-      "summaryEn": "GraphQL (GraphQL Query Language) is a Web and Internet protocol at the application layer over HTTP (common ports: 80/443).",
+      "summaryEn": "A query language and runtime that lets clients request exactly the fields they need from an API through a typed schema.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "Web 与互联网",
       "categoryShort": "Web",
       "color": "#4f8cff",
@@ -1950,7 +1947,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "HTTP 家族",
         "RPC 与 API"
       ],
-      "searchText": "graphql graphql graphql query language web l7 http 80/443 api 查询语言与运行时，客户端可精确声明所需数据字段。 graphql (graphql query language) is a web and internet protocol at the application layer over http (common ports: 80/443).  web api query  http 家族 rpc 与 api"
+      "searchText": "graphql graphql graphql query language web l7 http 80/443 api 查询语言与运行时，客户端可精确声明所需数据字段。 a query language and runtime that lets clients request exactly the fields they need from an api through a typed schema.  web api query  http 家族 rpc 与 api"
     },
     {
       "id": "sse",
@@ -2814,11 +2811,10 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 7348",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "VXLAN (Virtual Extensible LAN) is a networking protocol across layers L2/L3 over UDP (common ports: 4789).",
+      "summaryEn": "An overlay protocol that encapsulates Ethernet frames in UDP packets, extending Layer 2 networks across Layer 3 boundaries with 24-bit identifiers.",
       "dependsOn": [
         "udp"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "网络分层",
       "categoryShort": "网络",
       "color": "#00b8a9",
@@ -2827,7 +2823,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "二层与隧道",
         "VPN 与隧道"
       ],
-      "searchText": "vxlan vxlan virtual extensible lan network l2/l3 udp 4789 把二层帧封装在 udp 中，构建大二层 overlay 网络。 vxlan (virtual extensible lan) is a networking protocol across layers l2/l3 over udp (common ports: 4789). rfc 7348 overlay sdn udp  二层与隧道 vpn 与隧道"
+      "searchText": "vxlan vxlan virtual extensible lan network l2/l3 udp 4789 把二层帧封装在 udp 中，构建大二层 overlay 网络。 an overlay protocol that encapsulates ethernet frames in udp packets, extending layer 2 networks across layer 3 boundaries with 24-bit identifiers. rfc 7348 overlay sdn udp  二层与隧道 vpn 与隧道"
     },
     {
       "id": "gre",
@@ -3155,11 +3151,10 @@ window.PROTOCOL_ATLAS_DATA = {
         "realtime-media"
       ],
       "status": "current",
-      "summaryEn": "RTMP (Real-Time Messaging Protocol) is an audio/video and streaming protocol at the application layer over TCP (common ports: 1935).",
+      "summaryEn": "A TCP-based protocol for delivering low-latency live audio, video and data between encoders, media servers and players.",
       "dependsOn": [
         "tcp"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "音视频与流媒体",
       "categoryShort": "音视频",
       "color": "#f59e0b",
@@ -3167,7 +3162,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "实时音视频传输"
       ],
-      "searchText": "rtmp rtmp real-time messaging protocol media l7 tcp 1935 adobe 推出的低延迟流媒体协议，曾广泛用于直播推流。 rtmp (real-time messaging protocol) is an audio/video and streaming protocol at the application layer over tcp (common ports: 1935).  streaming live adobe  实时音视频传输"
+      "searchText": "rtmp rtmp real-time messaging protocol media l7 tcp 1935 adobe 推出的低延迟流媒体协议，曾广泛用于直播推流。 a tcp-based protocol for delivering low-latency live audio, video and data between encoders, media servers and players.  streaming live adobe  实时音视频传输"
     },
     {
       "id": "rtmps",
@@ -4090,9 +4085,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "storage-network"
       ],
       "status": "current",
-      "summaryEn": "NVMe (Non-Volatile Memory Express) is a hardware and bus protocol across layers L3/L7 over PCIe.",
+      "summaryEn": "A high-performance protocol for accessing solid-state storage over PCIe with deep queues and low latency; NVMe-oF extends it over networks.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "硬件与总线",
       "categoryShort": "硬件",
       "color": "#8b5cf6",
@@ -4101,7 +4095,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "计算机扩展与存储总线",
         "存储网络"
       ],
-      "searchText": "nvme nvme non-volatile memory express hardware l3/l7 pcie 无 为 pcie ssd 设计的高并发存储协议，低延迟、队列深度大。 nvme (non-volatile memory express) is a hardware and bus protocol across layers l3/l7 over pcie.  storage ssd pcie  计算机扩展与存储总线 存储网络"
+      "searchText": "nvme nvme non-volatile memory express hardware l3/l7 pcie 无 为 pcie ssd 设计的高并发存储协议，低延迟、队列深度大。 a high-performance protocol for accessing solid-state storage over pcie with deep queues and low latency; nvme-of extends it over networks.  storage ssd pcie  计算机扩展与存储总线 存储网络"
     },
     {
       "id": "i2s",
@@ -5030,11 +5024,10 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 7252",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "CoAP (Constrained Application Protocol) is an industrial automation and IoT protocol at the application layer over UDP (common ports: 5683/5684).",
+      "summaryEn": "A lightweight application-layer protocol for constrained devices and IoT, using UDP with a request/response model and optional DTLS security.",
       "dependsOn": [
         "udp"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "工业与物联网",
       "categoryShort": "IoT",
       "color": "#10b981",
@@ -5042,7 +5035,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "物联网协议"
       ],
-      "searchText": "coap coap constrained application protocol industrial l7 udp 5683/5684 受限设备上的类 rest 协议，支持观察、资源发现与 dtls。 coap (constrained application protocol) is an industrial automation and iot protocol at the application layer over udp (common ports: 5683/5684). rfc 7252 iot rest constrained  物联网协议"
+      "searchText": "coap coap constrained application protocol industrial l7 udp 5683/5684 受限设备上的类 rest 协议，支持观察、资源发现与 dtls。 a lightweight application-layer protocol for constrained devices and iot, using udp with a request/response model and optional dtls security. rfc 7252 iot rest constrained  物联网协议"
     },
     {
       "id": "lorawan",
@@ -5563,11 +5556,10 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 4301",
       "org": "IETF",
       "status": "legacy",
-      "summaryEn": "IPsec (Internet Protocol Security) is a security and authentication protocol at the network layer over IP (common ports: 500/4500).",
+      "summaryEn": "A suite of protocols that encrypts and authenticates IP packets, providing secure VPN tunnels with ESP/AH and IKE key exchange.",
       "dependsOn": [
         "ipv4"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "安全与认证",
       "categoryShort": "安全",
       "color": "#ef4444",
@@ -5575,7 +5567,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "VPN 与隧道"
       ],
-      "searchText": "ipsec ipsec internet protocol security security l3 ip 500/4500 在网络层对 ip 包进行加密与认证，常用于站点到站点 vpn。 ipsec (internet protocol security) is a security and authentication protocol at the network layer over ip (common ports: 500/4500). rfc 4301 vpn encryption network  vpn 与隧道"
+      "searchText": "ipsec ipsec internet protocol security security l3 ip 500/4500 在网络层对 ip 包进行加密与认证，常用于站点到站点 vpn。 a suite of protocols that encrypts and authenticates ip packets, providing secure vpn tunnels with esp/ah and ike key exchange. rfc 4301 vpn encryption network  vpn 与隧道"
     },
     {
       "id": "ikev2",
@@ -5967,9 +5959,8 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 6749",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "OAuth 2.0 (OAuth 2.0 Authorization Framework) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
+      "summaryEn": "An authorization framework that lets applications obtain limited access to a user resources through access tokens instead of sharing passwords.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "安全与认证",
       "categoryShort": "安全",
       "color": "#ef4444",
@@ -5977,7 +5968,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "认证与授权"
       ],
-      "searchText": "oauth2 oauth 2.0 oauth 2.0 authorization framework security l7 http 443 授权框架，让第三方应用获取受限资源访问权限。 oauth 2.0 (oauth 2.0 authorization framework) is a security and authentication protocol at the application layer over http (common ports: 443). rfc 6749 auth authorization api  认证与授权"
+      "searchText": "oauth2 oauth 2.0 oauth 2.0 authorization framework security l7 http 443 授权框架，让第三方应用获取受限资源访问权限。 an authorization framework that lets applications obtain limited access to a user resources through access tokens instead of sharing passwords. rfc 6749 auth authorization api  认证与授权"
     },
     {
       "id": "oidc",
@@ -6030,9 +6021,8 @@ window.PROTOCOL_ATLAS_DATA = {
       ],
       "org": "OASIS",
       "status": "current",
-      "summaryEn": "SAML 2.0 (Security Assertion Markup Language 2.0) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
+      "summaryEn": "An XML-based standard for exchanging authentication and authorization assertions between an identity provider and a service provider.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "安全与认证",
       "categoryShort": "安全",
       "color": "#ef4444",
@@ -6040,7 +6030,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "认证与授权"
       ],
-      "searchText": "saml saml 2.0 security assertion markup language 2.0 security l7 http 443 企业单点登录常用的 xml 断言交换标准。 saml 2.0 (security assertion markup language 2.0) is a security and authentication protocol at the application layer over http (common ports: 443).  sso identity xml  认证与授权"
+      "searchText": "saml saml 2.0 security assertion markup language 2.0 security l7 http 443 企业单点登录常用的 xml 断言交换标准。 an xml-based standard for exchanging authentication and authorization assertions between an identity provider and a service provider.  sso identity xml  认证与授权"
     },
     {
       "id": "jwt",
@@ -6063,9 +6053,8 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 7519",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "JWT (JSON Web Token) is a security and authentication protocol at the application layer over HTTP (common ports: 443).",
+      "summaryEn": "A compact, signed token format for transmitting claims between parties, commonly used to carry identity and authorization information.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "安全与认证",
       "categoryShort": "安全",
       "color": "#ef4444",
@@ -6073,7 +6062,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "认证与授权"
       ],
-      "searchText": "jwt jwt json web token security l7 http 443 以 json 表示声明的紧凑令牌格式，用于身份与授权传递。 jwt (json web token) is a security and authentication protocol at the application layer over http (common ports: 443). rfc 7519 token json auth  认证与授权"
+      "searchText": "jwt jwt json web token security l7 http 443 以 json 表示声明的紧凑令牌格式，用于身份与授权传递。 a compact, signed token format for transmitting claims between parties, commonly used to carry identity and authorization information. rfc 7519 token json auth  认证与授权"
     },
     {
       "id": "x509",
@@ -6195,11 +6184,10 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 4033",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "DNSSEC (DNS Security Extensions) is a security and authentication protocol at the application layer over TCP/UDP (common ports: 53).",
+      "summaryEn": "A set of DNS extensions that sign resource records in a chain of trust, letting resolvers verify that answers have not been forged.",
       "dependsOn": [
         "dns"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "安全与认证",
       "categoryShort": "安全",
       "color": "#ef4444",
@@ -6208,7 +6196,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "域名与发现",
         "传输安全与 PKI"
       ],
-      "searchText": "dnssec dnssec dns security extensions security l7 tcp/udp 53 通过数字签名验证 dns 应答的真实性与完整性。 dnssec (dns security extensions) is a security and authentication protocol at the application layer over tcp/udp (common ports: 53). rfc 4033 dns signature security  域名与发现 传输安全与 pki"
+      "searchText": "dnssec dnssec dns security extensions security l7 tcp/udp 53 通过数字签名验证 dns 应答的真实性与完整性。 a set of dns extensions that sign resource records in a chain of trust, letting resolvers verify that answers have not been forged. rfc 4033 dns signature security  域名与发现 传输安全与 pki"
     },
     {
       "id": "smtp",
@@ -6474,9 +6462,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "file-share"
       ],
       "status": "current",
-      "summaryEn": "SMB (Server Message Block) is an application services protocol at the application layer over TCP (common ports: 445).",
+      "summaryEn": "A network file and printer sharing protocol providing authenticated access to shared files, named pipes and remote services.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "应用服务",
       "categoryShort": "应用",
       "color": "#3b82f6",
@@ -6484,7 +6471,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "文件共享与同步"
       ],
-      "searchText": "smb smb server message block app l7 tcp 445 windows 文件与打印机共享协议，也用于 nas 访问。 smb (server message block) is an application services protocol at the application layer over tcp (common ports: 445).  file windows nas  文件共享与同步"
+      "searchText": "smb smb server message block app l7 tcp 445 windows 文件与打印机共享协议，也用于 nas 访问。 a network file and printer sharing protocol providing authenticated access to shared files, named pipes and remote services.  file windows nas  文件共享与同步"
     },
     {
       "id": "nfs",
@@ -6507,11 +6494,10 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 7530",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "NFS (Network File System) is an application services protocol at the application layer over TCP/UDP (common ports: 2049).",
+      "summaryEn": "A distributed file-system protocol that lets a client mount and access files on a remote server as if they were local.",
       "dependsOn": [
         "oncrpc"
       ],
-      "summaryEnGenerated": true,
       "categoryLabel": "应用服务",
       "categoryShort": "应用",
       "color": "#3b82f6",
@@ -6519,7 +6505,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "文件共享与同步"
       ],
-      "searchText": "nfs nfs network file system app l7 tcp/udp 2049 unix/linux 环境常用的分布式文件系统协议。 nfs (network file system) is an application services protocol at the application layer over tcp/udp (common ports: 2049). rfc 7530 file unix storage  文件共享与同步"
+      "searchText": "nfs nfs network file system app l7 tcp/udp 2049 unix/linux 环境常用的分布式文件系统协议。 a distributed file-system protocol that lets a client mount and access files on a remote server as if they were local. rfc 7530 file unix storage  文件共享与同步"
     },
     {
       "id": "telnet",
@@ -6938,9 +6924,8 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 3261",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "SIP (Session Initiation Protocol) is an application services protocol at the application layer over TCP/UDP (common ports: 5060/5061).",
+      "summaryEn": "A signalling protocol for setting up, modifying and terminating real-time multimedia sessions such as VoIP calls and video conferences.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "应用服务",
       "categoryShort": "应用",
       "color": "#3b82f6",
@@ -6948,7 +6933,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "实时音视频传输"
       ],
-      "searchText": "sip sip session initiation protocol app l7 tcp/udp 5060/5061 创建、修改和终止实时会话，voip 与视频会议核心信令。 sip (session initiation protocol) is an application services protocol at the application layer over tcp/udp (common ports: 5060/5061). rfc 3261 voip signaling conference  实时音视频传输"
+      "searchText": "sip sip session initiation protocol app l7 tcp/udp 5060/5061 创建、修改和终止实时会话，voip 与视频会议核心信令。 a signalling protocol for setting up, modifying and terminating real-time multimedia sessions such as voip calls and video conferences. rfc 3261 voip signaling conference  实时音视频传输"
     },
     {
       "id": "h323",
@@ -7110,9 +7095,8 @@ window.PROTOCOL_ATLAS_DATA = {
       "standard": "RFC 7143",
       "org": "IETF",
       "status": "current",
-      "summaryEn": "iSCSI (Internet Small Computer Systems Interface) is a storage and messaging protocol at the application layer over TCP (common ports: 3260).",
+      "summaryEn": "A storage networking protocol that transports SCSI commands over TCP/IP, presenting remote block devices as local disks.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "存储与消息",
       "categoryShort": "存储",
       "color": "#6366f1",
@@ -7120,7 +7104,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "存储网络"
       ],
-      "searchText": "iscsi iscsi internet small computer systems interface storage l7 tcp 3260 把 scsi 命令封装在 tcp 上，构建 ip 存储网络。 iscsi (internet small computer systems interface) is a storage and messaging protocol at the application layer over tcp (common ports: 3260). rfc 7143 block storage scsi  存储网络"
+      "searchText": "iscsi iscsi internet small computer systems interface storage l7 tcp 3260 把 scsi 命令封装在 tcp 上，构建 ip 存储网络。 a storage networking protocol that transports scsi commands over tcp/ip, presenting remote block devices as local disks. rfc 7143 block storage scsi  存储网络"
     },
     {
       "id": "fibrechannel",
@@ -7339,9 +7323,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "message-queue"
       ],
       "status": "current",
-      "summaryEn": "Kafka Protocol (Apache Kafka Wire Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 9092).",
+      "summaryEn": "A distributed event-streaming platform that stores records in durable partitioned logs and lets consumers replay and process them at scale.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "存储与消息",
       "categoryShort": "存储",
       "color": "#6366f1",
@@ -7349,7 +7332,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "消息队列与缓存"
       ],
-      "searchText": "kafka kafka protocol apache kafka wire protocol storage l7 tcp 9092 分布式事件流平台的二进制请求-响应协议。 kafka protocol (apache kafka wire protocol) is a storage and messaging protocol at the application layer over tcp (common ports: 9092).  streaming event messaging  消息队列与缓存"
+      "searchText": "kafka kafka protocol apache kafka wire protocol storage l7 tcp 9092 分布式事件流平台的二进制请求-响应协议。 a distributed event-streaming platform that stores records in durable partitioned logs and lets consumers replay and process them at scale.  streaming event messaging  消息队列与缓存"
     },
     {
       "id": "amqp",
@@ -7370,9 +7353,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "message-queue"
       ],
       "status": "current",
-      "summaryEn": "AMQP (Advanced Message Queuing Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 5672).",
+      "summaryEn": "An open messaging protocol for queues, exchanges and routing, enabling reliable asynchronous communication between applications and brokers.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "standard": "OASIS AMQP 1.0 (ISO/IEC 19464:2014)",
       "categoryLabel": "存储与消息",
       "categoryShort": "存储",
@@ -7381,7 +7363,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "消息队列与缓存"
       ],
-      "searchText": "amqp amqp advanced message queuing protocol storage l7 tcp 5672 面向消息中间件的开放标准协议，支持路由与事务。 amqp (advanced message queuing protocol) is a storage and messaging protocol at the application layer over tcp (common ports: 5672). oasis amqp 1.0 (iso/iec 19464:2014) message broker rabbitmq  消息队列与缓存"
+      "searchText": "amqp amqp advanced message queuing protocol storage l7 tcp 5672 面向消息中间件的开放标准协议，支持路由与事务。 an open messaging protocol for queues, exchanges and routing, enabling reliable asynchronous communication between applications and brokers. oasis amqp 1.0 (iso/iec 19464:2014) message broker rabbitmq  消息队列与缓存"
     },
     {
       "id": "stomp",
@@ -7465,9 +7447,8 @@ window.PROTOCOL_ATLAS_DATA = {
         "message-queue"
       ],
       "status": "current",
-      "summaryEn": "RESP (REdis Serialization Protocol) is a storage and messaging protocol at the application layer over TCP (common ports: 6379).",
+      "summaryEn": "An in-memory data store used as a cache, message broker and key-value database, supporting strings, lists, sets, hashes and streams.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "存储与消息",
       "categoryShort": "存储",
       "color": "#6366f1",
@@ -7475,7 +7456,7 @@ window.PROTOCOL_ATLAS_DATA = {
       "familyLabels": [
         "消息队列与缓存"
       ],
-      "searchText": "redis resp redis serialization protocol storage l7 tcp 6379 redis 客户端与服务器的简单序列化协议。 resp (redis serialization protocol) is a storage and messaging protocol at the application layer over tcp (common ports: 6379).  cache kv redis  消息队列与缓存"
+      "searchText": "redis resp redis serialization protocol storage l7 tcp 6379 redis 客户端与服务器的简单序列化协议。 an in-memory data store used as a cache, message broker and key-value database, supporting strings, lists, sets, hashes and streams.  cache kv redis  消息队列与缓存"
     },
     {
       "id": "memcached",
@@ -8734,9 +8715,8 @@ window.PROTOCOL_ATLAS_DATA = {
       ],
       "org": "W3C",
       "status": "current",
-      "summaryEn": "SOAP (Simple Object Access Protocol) is a Web and Internet protocol at the application layer over HTTP (common ports: 80/443).",
+      "summaryEn": "A structured XML messaging protocol with a strict envelope and WSDL contracts, used for formal, transactional web-service integrations.",
       "dependsOn": [],
-      "summaryEnGenerated": true,
       "categoryLabel": "Web 与互联网",
       "categoryShort": "Web",
       "color": "#4f8cff",
@@ -8745,7 +8725,7 @@ window.PROTOCOL_ATLAS_DATA = {
         "HTTP 家族",
         "RPC 与 API"
       ],
-      "searchText": "soap soap simple object access protocol web l7 http 80/443 基于 xml 的消息交换协议，企业服务中曾广泛用于 web service。 soap (simple object access protocol) is a web and internet protocol at the application layer over http (common ports: 80/443).  web xml service  http 家族 rpc 与 api"
+      "searchText": "soap soap simple object access protocol web l7 http 80/443 基于 xml 的消息交换协议，企业服务中曾广泛用于 web service。 a structured xml messaging protocol with a strict envelope and wsdl contracts, used for formal, transactional web-service integrations.  web xml service  http 家族 rpc 与 api"
     },
     {
       "id": "jsonrpc",
